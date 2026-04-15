@@ -1,0 +1,5501 @@
+ls
+;s
+ls
+clear
+ls
+cd lua
+config nu
+ls
+;s
+ls
+config nu
+nvim ~/.config/nushell/config.nu<\n>
+shfd
+shd
+ls
+ls -a
+source ~/.config/nushell/config.nu<\n>
+ls
+shdd
+shd
+sudo systemctl status ollama
+ollama serve
+sudo systemctl status ollama
+clear
+cls
+ls
+config nu
+l
+cls
+ls
+cls
+l
+ls
+cls
+cd re
+ls
+cd ResumeAnalysis/
+cd ..
+ls
+cla
+cls
+cd re
+cd Re
+cls
+cd re
+cd bin
+cls
+systemctl status bluetooth<\n>
+bluetoothctl<\n>
+cls
+lsa
+ls
+cd re
+clear
+ollama serve
+clear
+cd re
+which zoxide
+ls
+cls
+z re
+.bashrc
+vim
+config nu
+cls
+config nu
+vim .bashrc
+echo $SHELL<\n>
+echo $env.SHELL
+config nu
+cls
+config nu
+zoxide init nushell | save -f ~/.config/nushell/zoxide.nu<\n>
+re
+z
+y
+cls
+cd re
+cd Re
+cd ResumeAnalysis/
+cd .
+cd ..
+cd Re
+z re
+z Re
+cls
+which zoxide<\n>zoxide --version<\n>
+which zoxid
+which zoxidcls
+cls
+which zoxide
+<\n>zoxide --version<\n>
+nvim ~/.config/nushell/env.nu<\n>
+which zoxide
+which z
+cls
+nvim ~/.config/nushell/env.nu<\n>
+cd re
+config nu
+cd re
+zoxide init nushell > ~/.config/nushell/zoxide.nu<\n>
+zoxide init nushell | save ~/.config/nushell/zoxide.nu<\n>
+cd nu
+cd .c
+cd .config/nushell/
+ls
+cd ~
+zoxide init nushell | save -f ~/.config/nushell/zoxide.nu<\n>
+cd re
+z re
+cd re
+cd nu
+cd ResumeAnalysis/
+cd ..
+cls
+cd .c
+z nu
+cls
+/
+ls
+cd ~
+ls
+//
+ls
+cd
+ls
+\
+config nu
+cls
+\
+\
+\
+cd
+\
+cd re
+config nu
+cd
+cd re
+cd
+cd re
+vim ~/.config/nushell/config.nu
+cd
+vim ~/.config/nushell/config.nu
+cd
+cd re
+cd nu
+cd
+yazi
+cls
+systemctl status bluetooth<\n>
+sudo systemctl status ollama
+ollama
+sudo systemctl status ollama
+ollama serve
+re
+cd re
+cls
+nvim ~/.config/nushell/config.nu<\n>
+source ~/.config/nushell/config.nu<\n>
+nvim ~/.config/nushell/config.nu<\n>
+source ~/.config/nushell/config.nu<\n>
+nvim ~/.config/nushell/config.nu<\n>
+source ~/.config/nushell/config.nu<\n>
+cls
+c
+nvim ~/.config/nushell/config.nu<\n>
+source ~/.config/nushell/config.nu<\n>
+nvim ~/.config/nushell/config.nu<\n>
+cls
+source ~/.config/nushell/config.nu<\n>
+cls
+source ~/.config/nushell/config.nu<\n>
+reboot
+reL
+reboot
+cd re
+activate
+cls
+source ~/.config/nushell/config.nu<\n>qq
+source .venv/bin/activate
+cd bin
+source actiivate
+source activate
+cd
+cd re
+cls
+source .venv/bin/activate
+cd bin
+ls
+overlay use .venv/bin/activate.nu<\n>
+cd re
+overlay use .venv/bin/activate.nu<\n>l
+overlay use .venv/bin/activate.nu\<\n>l
+overlay use .venv/bin/activate.nu
+cls
+overlay use .venv/bin/activate.nu<\n>
+cd ..
+rm -rf .venv
+python -m venv .venv
+ls .venv/bin/
+nvim .venv/bin/activate.nu
+overlay use .venv/bin/activate.nu<\n>
+rm -rf .venv
+cls
+python -m venv .venv
+bash -c .venv/bin/activate
+bash -c source .venv/bin/activate
+bash -c" source .venv/bin/activate"
+bash -c "source .venv/bin/activate"
+cls
+bash -c "source .venv/bin/activate"
+cls
+pip install -r requirements.txt
+pipp
+pip
+python
+cls
+bash -c "source .venv/bin/activate"
+streamlit run app.py
+cd re
+bash -c "source .venv/bin/activate"
+streamlit run app.py
+ls
+sudo pacman -S bash-autosuggestions<\n>
+bash -c "source .venv/bin/activate"
+which python
+vim .venv/bin/activate.nu<\n>
+overlay use .venv/bin/activate.nu<\n>
+vim .venv/bin/activate.nu<\n>
+overlay use .venv/bin/activate.nu<\n>
+which pythonl
+which python
+cls
+overlay use .venv/bin/activate.nu
+which python
+vim .venv/bin/activate.nu<\n>
+overlay hide
+overlay use .venv/bin/activate.nul
+overlay use .venv/bin/activate.nu
+cls
+which python
+cls
+overlay use .venv/bin/activate.nu
+which python
+vim .venv/bin/activate.nu <\n>
+overlay hide
+overlay use .venv/bin/activate.nu
+which python
+ls
+overlay use .venv/bin/activate.nu
+cd re
+cls
+overlay use .venv/bin/activate.nu
+which python
+bash -c c
+c
+venv activate
+uv -h
+rm .venv/bin/activate.nu <\n>
+rm -r .venv/bin/activate.nu <\n>
+ls
+cd
+sudo pacman -S uv<\n>
+cls
+cd re
+rm -rf .venvl
+uv init
+ls
+uv add -r requirements.txt
+ollama serve l
+uv run streamlit run app.py
+source /home/rishal/ResumeAnalysis/.venv/bin/activate
+ollama serve
+ollama list
+sudo systemctl start ollama
+ollama pull phi4
+ollama run phi helllooo
+ollama run phi4 helllooo
+cd re
+nvim /
+nvim .
+cd re
+history
+remove-item 283
+cd rre
+cd re
+systemctl status ollama
+systemctl stop ollama
+ollama list
+ollama serve mistral
+ollama serve
+ollama serve
+ollama list
+systemctl status ollamal
+sudo systemctl start ollama
+ollama list
+sudo systemctl start ollama
+ollama serve
+ollama list
+nvim .
+cd re
+systemctl status ollamal
+ollama list
+git add .
+python backend/scraper.py
+ls
+streamlit run app.py
+tail -n 20 scraper.log
+sudo pacman -S libmpeg2 ffmpeg<\n>
+xev
+cls
+xev
+sudo pacman -S keyd<\n>sudo systemctl enable --now keyd<\n>
+sudo nano /etc/keyd/default.conf<\n>
+config nu
+sudo nano /etc/keyd/default.conf<\n>
+nano
+sudo nano /etc/keyd/default.conf<\n>
+sudo nvim /etc/keyd/default.conf<\n>
+sudo systemctl restart keyd<\n>
+config nul
+config nu
+sudo nano /etc/keyd/default.conf<\n>
+bas
+bashh
+cls
+clear
+sudo nano /etc/keyd/default.conf<\n>
+sudo nvim /etc/keyd/default.conf<\n>
+config nu
+cls
+nano
+sudo nano
+sudo nvim /etc/keyd/default.conf<\n>
+sudo systemctl restart keyd
+cls
+systemctl status keyd<\n>
+sudo pacman -S evtest<\n>
+sudo evtest
+sudo evtest /dev/input/event28<\n>
+udevadm info /dev/input/event28 | grep -E 'ID_VENDOR_ID|ID_MODEL_ID'<\n>
+sudo nano /etc/udev/hwdb.d/90-kreo-chimera.hwdb<\n>
+sudo vim /etc/udev/hwdb.d/90-kreo-chimera.hwdb<\n>
+sudo nvim /etc/udev/hwdb.d/90-kreo-chimera.hwdb<\n>
+sudo rm -rf /etc/udev/hwdb.d/90-kreo-chimera.hwdb<\n>
+cls
+reboot
+sudo rm -rf /etc/udev/hwdb.d/90-kreo-chimera.hwdb<\n>
+sudo systemd-hwdb update
+sudo udevadm trigger
+reboot
+shd
+gemini
+shd
+rbt
+rbty
+rbt
+java -v
+java --version
+cls
+gh -h
+cls
+flutter doctor
+ls
+touch .bashrc
+cat .bashrc
+which chrome
+which google-chrome
+grep -r google-chrome
+cls
+which google-chrme
+which google-chrome
+grep -i chrome
+flatpak list | grep -i chrome
+cls
+which google-chrome
+bash
+cd /usr/bin/google-chrome<\n>
+/usr/bin/google-chrome<\n>
+cd usr/bin/google-chrome<\n>
+cd ..
+ls
+cd rishal/
+ls
+cd ..
+ls
+cd ..
+ls
+cd ..
+cd bin
+ls
+ls *chrome*
+ls chrome
+cls
+cd
+cls
+which google-chrome-stable
+sudo ln -s /usr/bin/google-chrome-stable /usr/bin/google-chrome
+cls
+which google-chrome-stable
+which google-chrome
+cls
+flutter doctor
+flutter -h
+flutter doctor
+flutter doctor --android-licences
+flutter doctor --android-licenses
+cls
+flutter doctor
+flutter doctor --android-licenses
+cls
+flutter doctor
+config nu
+cls
+s
+cls
+nvim ~/.config/ghostty/config<\n>
+kj
+nvim ~/.config/ghostty/config<\n>
+cls
+nvim ~/.config/ghostty/config<\n>
+sudo pacman -S wl-clipboard<\n>
+wl-copy --version<\n>wl-paste<\n>
+nvim ~/.config/nvim/init.lua<\n>
+nvim
+cls
+nu
+nvim ~/.config/ghostty/config<\n>
+cls
+c
+type c
+bahs
+ls
+cd .config/omarchy/ls
+cd .config/omarchy
+ls
+cd
+ls
+cls
+config nu
+cd ~/.local/share/omarchy/default/bash/rc
+~/.local/share/omarchy/default/
+ls
+cd bash/ls
+cd bash
+ls
+cd aliases
+cat aliases
+cd
+config nu
+config nu
+config nu
+cls
+c
+yazi
+cls
+nu
+flutter doctor
+shd
+ollama list
+cd ew
+cd re
+ollama list
+git status -r
+ollama serve
+sudo systemctl start ollama
+ollama list
+cd re
+cd re
+git status
+git push origin main
+git remote
+git push -f origin main
+git fetch
+git branch -v
+git branch -r
+git push -f origin main
+cd re
+rbt
+sudo systemctl start ollama
+ollama list
+cls
+cd re
+uv run streamlit run app.py
+las
+ls
+systemctl status ollam
+clear
+cls
+uv run streamlit run app.py
+history
+history delete 486
+history clear
+history | select id command
+history --delete 486
+history --delete 486<\n>history --clear<\n>
+history
+$nu.config-path<\n>$nu.config-path<\n>
+$nu.config-path<\n>
+cd nu
+ls
+nvim history.txt
+cls
+uv run streamlit run app.py
+cd
+cd re
+cd con
+cd nu
+ls
+nvim history.txt
+cls
+shd
+cd re
+ollama list
+sudo systemctl start ollama
+cls
+sudo pacman -Syu<\n>sudo pacman -S cups hplip system-config-printer ghostscript<\n>
+sudo systemctl enable --now cups<\n>
+systemctl status cups<\n>
+sudo hp-setup<\n>
+lsusb | grep -i hp<\n>
+mkdir Python
+cd Python/
+nvim test.py
+python test.py
+nvim test.py
+python test.py
+nvim test.py
+python test.py
+gcc
+gcc -v
+cls
+mkdir Network
+cd ne
+cd Network/
+cd
+cd ne
+cd py
+cd
+cd ne
+cls
+cd nu
+nvim history.txt
+cls
+shd
+sudo systemctl start ollama
+ollama list
+cls
+cd re
+uv run streamlit run app.py
+nvim .
+uv run streamlit run app.py
+u
+nvim .
+uv run streamlit run app.py
+clear
+shd
+ls
+cd usr/
+cd usr
+cd /
+cd usr
+cd share/
+ls
+cd plymouth/
+ls
+cd themes/
+ls
+cd omarchy/
+ls
+files .
+nautilus .
+nautilus . &
+xdg-open .
+pwd
+cp `~/Downloads/ascii-art-text (1).png`/usr/share/plymouth/themes/omarchy
+sudo cp -f  ~/Downloads/ascii-art-text (1).png /usr/share/plymouth/themes/omarchy/logo.png
+sudo mv  ~/Downloads/ascii-art-text (1).png /usr/share/plymouth/themes/omarchy/logo.png
+cp /usr/share/plymouth/themes/omarchy/logo.png ~/Downloads/
+rm -f /usr/share/plymouth/themes/omarchy/logo.png
+sudo rm -f /usr/share/plymouth/themes/omarchy/logo.png
+ls
+sudo mv  ~/Downloads/logo.png /usr/share/plymouth/themes/omarchy/logo.png
+cd omarch
+cd the
+cd omarchy/
+ls
+sudo mkinitcpio -P
+rbt
+sudo mv  ~/Downloads/logo.png /usr/share/plymouth/themes/omarchy/logo.png
+sudo mkinitcpio -P
+rbt
+sudo pacman -S ethtool
+ip link
+ifconfig
+config
+ifconfig
+ip a
+sudo ethtool enp42s0<\n>
+sudo ethtool -s enp42s0 wol g<\n>
+sudo ethtool enp42s0 | grep Wake-on<\n>
+nmcli connection show<\n>
+sudo ethtool enp42s0 | grep Wake-on<\n>
+sudo nano /etc/systemd/system/wol-enp42s0.service<\n>
+sudo vim  /etc/systemd/system/wol-enp42s0.service<\n>
+sudo nvim  /etc/systemd/system/wol-enp42s0.service<\n>
+sudo systemctl daemon-reload<\n>sudo systemctl enable wol-enp42s0.service<\n>sudo systemctl start wol-enp42s0.service<\n>
+systemctl status wol-enp42s0.service<\n>
+sudo nano /usr/lib/systemd/system-shutdown/wol<\n>
+sudo nvim /usr/lib/systemd/system-shutdown/wol<\n>
+sudo chmod +x /usr/lib/systemd/system-shutdown/wol<\n>
+ls /etc/systemd/network<\n>
+sudo nano /etc/systemd/network/20-ethernet.network<\n>
+sudo nvim /etc/systemd/network/20-ethernet.network<\n>
+sudo systemctl restart systemd-networkd<\n>
+networkctl status enp42s0<\n>
+sudo nvim /etc/systemd/network/10-wol.link<\n>
+sudo systemctl restart systemd-networkd<\n>
+networkctl status enp42s0<\n>
+sudo nvim /etc/systemd/network/10-wol.link<\n>
+sudo systemctl restart systemd-networkd<\n>
+networkctl status enp42s0<\n>
+sudo
+sudo su
+sudo whoami
+whoami
+echo "kjkj" | sudo whoami
+cls
+sudo systemctl enable rustdesk.service<\n>sudo systemctl start rustdesk.service<\n>
+npm install
+npm run dev
+npm install axios
+shd
+sudo cp /home/rishal/bluetooth-reconnect.sh /etc/systemd/system-sleep/<\n># Install the systemd service<\n>sudo cp /home/rishal/bluetooth-reconnect.service /etc/systemd/system/<\n>sudo systemctl daemon-reload<\n>sudo systemctl enable bluetooth-reconnect.service
+c
+cd re
+uv r
+uv
+sudo ollama serve
+sudo systemctl start ollama
+gsettings set org.gnome.nautilus.preferences always-use-location-entry true<\n>gsettings set org.gnome.nautilus.preferences restore-tabs true<\n>
+uv run streamlit run app.py
+git status
+git branch
+git add .
+git commit -m "Fix caching statistics on analysis"
+git status
+ls
+nvim .gitignore
+git add .gitignore
+git status
+git commit -m "Fix caching statistics on analysis"
+git push origin rishal-milestonethree
+git push origin main
+ls
+git branch -v
+git branch -r
+git push origin main
+git push origin rishal-milestonethree:main
+git branch
+git push origin rishal-milestonethree:main
+git push -f origin rishal-milestonethree:main
+shd
+cd /home/rishal/.config/hypr/
+ls
+cat hypridle.conf.bak.1769264570
+cat hypridle.conf
+cp -r hypridle.conf.bak.1769264570 hypridle.conf
+cd /home/rishal/.config/hypr/
+git status
+cd do
+cd .
+cd ..
+cd tel
+cd `Downloads/Telegram Desktop/`
+cd te
+cd tel
+vlc @CC.Chernobyl.S01E03.1080p.WEBDL.MKVCage.mkv &
+mkdir InsightX
+cd InsightX/
+code .
+cd ..
+rm InsightX/
+cd
+mkdir InsightX
+cd .
+code .
+ls
+cd
+cd InsightX/
+code .
+pdftotext "Problem Statement.pdf" - 2>/dev/null || cat "Problem Statement.pdf" 2>/dev/null || python3 -c "import PyPDF2; f=open('Problem Statement.pdf','rb'); pdf=PyPDF2.PdfReader(f); print('\n'.join([page.extract_text() for page in pdf.pages]))" 2>/dev/null || echo "Need to install PDF tools"
+pdftotext "Submission Guide.pdf" - 2>/dev/null || cat "Submission Guide.pdf" 2>/dev/null || python3 -c "import PyPDF2; f=open('Submission Guide.pdf','rb'); pdf=PyPDF2.PdfReader(f); print('\n'.join([page.extract_text() for page in pdf.pages]))" 2>/dev/null || echo "Need to install PDF tools"
+pdftotext "Problem Statement.pdf" -
+pdftotext "Submission Guide.pdf" -
+head -20 imdb_top_1000.csv
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+git init
+cd /home/rishal/InsightX && cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+# OS
+.DS_Store
+Thumbs.db
+# Project specific
+*.log
+EOF
+cd /home/rishal/InsightX; git add .
+cd /home/rishal/InsightX; git status
+cd /home/rishal/InsightX; git commit -m "Initial commit"
+cd /home/rishal/InsightX; git remote add origin https://github.com/rishalsha/InsightX.git
+cd /home/rishal/InsightX; git branch -M main
+cd /home/rishal/InsightX; git push -u origin main
+cd /home/rishal/InsightX; ls -lh *.png
+cd /home/rishal/InsightX; git add blockbuster_analysis.ipynb director_revenue_enhanced.png genre_analysis_enhanced.png
+cd /home/rishal/InsightX; git commit -m "Add enhanced visualizations with detailed insights"
+cd /home/rishal/InsightX; git add blockbuster_analysis.ipynb
+cd /home/rishal/InsightX; git commit -m "Update notebook with enhanced visualization cells"
+cd /home/rishal/InsightX; git push origin main
+vlc `@CC.Chernobyl.S01E04. 1080p.WEBDL.mkv`
+vlc
+vlc &
+cd tel
+vlc @CC.Chernobyl.S01E01.1080p.WEBDL.MKVCage.mkv &
+start vlc
+cd
+start vlc
+vlc
+cls
+vlc
+start vlc
+start ^vlc<\n>
+hyperctl reload
+hyprctl reload
+c
+ca
+shd
+cd des
+cd
+cd Desktop/
+mkdir Hi
+cd gho
+ls
+cd gh
+cd shaders/
+ls
+hyprctl reload
+gh
+gh repo clone
+gh 
+git clone https://github.com/muhammad-thaha/Hostel-Mess-Management-System--HMS
+cd Hostel-Mess-Management-System--HMS/
+nvim .
+ls
+cat README.md
+c
+cat README.mdl
+cat README.md
+cd Spring
+nvim .
+mkdir backend
+ls
+cat HELP.md
+mvn
+node
+cls
+java --versionl
+java --version
+cls
+ls
+cat .gitignore
+cat .gitattributes
+cls
+ls
+cd src/
+ls
+..
+mv -r src backend
+cls
+ls
+mv src backend
+ls
+cd backend/
+ls
+cd crc
+cd src/
+ls
+cd main/
+ls
+cd java/
+ls
+cd com/
+ls
+cd example/
+cd
+ls
+cd ex
+ls
+cd demo/
+ls
+cd  ..
+rm demo/
+rm -f demo/
+rm -F demo
+rm -h
+rm --force demo/
+rm -rf  demo
+ls
+mkdir auth
+cd auth && nvim .
+cd auth; nnvim .
+..
+cd auth; nvim .
+ls
+nvim AuthApplication.java
+c
+rustdesk --version
+cd Downloads/
+mv Login ~/
+cd
+ls
+cd Login/
+cls
+ls
+cd src/
+l;s
+ls
+cd main/
+cd ..
+nvim .
+cd lo
+cd log
+cd hyp
+ls
+hyprctl reload
+mvn
+cls
+mvn clean install
+ls
+cd target/
+ls
+cd ..
+mvn spring-boot run
+mvn spring-boot:run
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+nvim .
+mvn spring-boot:run
+shd
+git clone https://github.com/shadowmkj/lcode.git
+go -v
+go
+cd lcode/
+ls
+cd lc
+go build .
+cat main.go
+cat go.
+ls
+./lcode
+./lcode pick 1
+ls
+./lcode auth
+ls
+cp .env.example .env
+nvim .env
+./lcode submit two-sum.py
+cldd
+ls
+fd
+fd .dotfiles
+fd dotfiles
+ls
+fd -h
+fd | fzf 
+cls
+gh
+git clone https://github.com/shadowmkj/.dotfiles.git
+yazi .
+cd nvim
+cd
+cd .config/nvim/
+ls
+nvim .
+nvim
+nvim .
+cd ..
+cd
+cls
+ls
+cd Login/
+nvim .
+cd lo
+mongosh
+docker
+cls
+docker run -d --name mongodb -p 27017:27017 mongo
+docker ps
+nvim .
+sh
+shd
+ngrok
+ngrok -h
+cls
+ssh
+ngrok config add-authtoken 36TxhgcBPkbFw3h5PyJbKCp5Q1L_6WtdCn68aqoXcGQoeMDmL
+ssh rishal@192.168.1.73
+Hello
+ls
+sudo systemctl status sshd
+ngrok tcp 22
+ssh rishal@https://unjealous-ciliary-muriel.ngrok-free.dev -p 22
+ngrok tcp 22
+sudo systemctl stop sshd
+cls
+ls
+cd lo
+docker ps
+docker run -d --name mongodb -p 27017:27017 mongo
+docker ps -a
+docker start mongo
+docker start mongodb
+docker ps 
+cd l
+cls
+mvn spring-boot:run
+mvn spring-boot:runi
+mvn spring-boot:run
+ls
+/
+ls
+cd  /
+ls
+cd usr/
+cd bin/
+ls
+pwd
+cd
+ls
+sudo mv lcode/lcode /usr/bin
+lcode
+lcode auth
+flutter docor
+flutter doctor
+cls
+sudo lcode auth
+shd
+ls
+cd Spring/
+ls
+cd ..
+rm -rf Spring/.
+ls
+git clone https://github.com/mosh-hamedani/spring-api-starter
+ls
+cd spring-api-starter/
+ls
+cd src/main/java/com/codewithmosh/store/StoreApplication.java
+cd store
+cd src/main/java/com/codewithmosh/store/
+ls
+cd Login/
+docker ps 
+docker start mongodb
+cls
+cd
+ls
+.cache/yay/
+ls
+rm -rf mongodb-compass*
+sudo rm -rf mongo*
+ls
+yay -S mongodb-compass-stable
+cd
+ls
+cd spring-api-starter/
+ls
+yay -S mongodb-compass-beta
+mongosh
+cd
+cls
+docker ps
+docker exec -it 686a20614fe0
+cd Login/
+ls
+cd log
+mvn spring-boot:run
+cd nvim
+cd
+cd .config/nvim/ls
+cd .config/nvim/
+ls
+yazi
+nvim .
+ls
+cd 
+cd Login/
+cd Login
+mkdir Login
+cd
+ls
+cd Login/
+ls
+mv * Login/
+ls
+cd Login/
+ls
+..
+npm create vite@latest
+cd frontend/
+ls
+nvim .
+npm run
+npm run dev
+cd ..
+cd Login/
+mvn spring-boot:run
+mvn clean install
+ls
+cd Login/
+mvn spring-boot:run
+git clone https://github.com/videolan/vlc.git
+./bootstrap
+./configure
+./compile
+git status
+./bin/vlc
+cat vlc compile
+make -j4 && ./vlc
+./vlc
+make -j4
+shd
+sudo systemctl start ollama
+cd re
+uv run streamlit run app.py
+ls
+git clone https://github.com/rishalsha/Project-Mini.git
+cd Project-Mini/
+cls 
+ks
+ls
+npm i
+cd backend/
+ls
+mvn spring-boot:run
+mvn clean install 
+mvn spring-boot:run
+docker pull postgres:16<\n>
+docker run -d --name pgdb
+docker exec -it pgdb psql -U postgres<\n>
+docker ps
+docker exec -it backend-postgres-1 psql -U postgres<\n>
+docker -v
+ls
+cd src/main/java/com/portfolio/
+ls
+cd backend/
+ls
+cd
+cd min
+cd backend/
+ls
+nvim .
+ls
+docker compose up -d
+docker ps
+docker exec -it postgres_db psql -U postgres<\n>
+docker ps
+docker exec -it pgdb psql -U postgres -P Rishalsh@786<\n>
+cd mi
+git rebase -i c3285c8e94fba6b2f3c4adfe1b2875a46013e8e1
+git status
+nvim .
+git add .gitignore
+git status
+cls
+git status
+git add .gitignore
+git commit
+git commit 
+git push 
+git branch
+git pull
+git status
+git stash
+git stash drop
+git pull
+git add .
+git status
+cat .gitignore
+git log
+git push 
+git rebase -i c3285c8e94fba6b2f3c4adfe1b2875a46013e8e1
+git status
+git add .
+git commit -m "Added Docker-Compose"
+git push
+git rebase -i c3285c8e94fba6b2f3c4adfe1b2875a46013e8e1
+git rebase -i --root 
+nvim .
+git status
+lazygit
+git status
+git commit --amend --no-edit
+git rebase --continue
+git status
+nvim .
+git add backend/src/main/resources/application.properties
+git rebase --continue
+cd Login/
+cls
+git rebase --continue
+cd ..
+cd mio
+cd mi
+cls
+cd min
+git rebase --continue
+cd min
+git add backend/src/main/resources/application.properties
+git rebase --continue
+git add backend/src/main/resources/application.properties
+git rebase --continue
+cls
+git push --force
+cat .gitignore
+ls
+git status
+git rm -r --cached backend/target
+git status
+git add .
+git commit -m
+git commit -m "<\n>Removed target files"
+cls
+git push
+docker ps
+docker exec -it pgdb psql -U postgres 
+docker exec -it postgres_db psql -U postgres<\n>
+cd backend/
+mvn spring-boot:run
+mvn clean install -DskipTests
+mvn spring-boot:run
+mvn spring-boot:run -e
+cd /home/rishal/Project-Mini/backend
+mvn spring-boot:run
+java -version && mvn -version
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+overlay use /home/rishal/InsightX/.venv/bin/activate.nu
+cd /home/rishal/Project-Mini
+npm -v && node -v
+cd /home/rishal/Project-Mini/backend && mvn spring-boot:run
+cd /home/rishal/Project-Mini/backend; mvn spring-boot:run
+mvn spring-boot:run
+npm i
+sudo systemctl status ollama
+ollama list
+cd ba
+mvn spring-boot:run
+cd /home/rishal/Project-Mini/backend; docker ps | grep postgres
+cd /home/rishal/Project-Mini/backend; mvn spring-boot:run
+cd re
+uv run streamlit run app.py
+cd mi
+git status
+git add .
+git commit -m "Improved prompting and rate limit"
+git push
+cd systemd
+cd /etc/systemd/
+ls
+nvim logind.conf
+sudo nvim sy
+cd hyprla
+cd hy
+ls
+hyprland.conf
+nvim hyprland.conf
+:
+nvim logind.conf
+cd /etc/systemd/logind.conf
+cd /etc/systemd/
+nvim logind.conf
+sudo systemctl restart systemd-logind
+sudo pacman -S swww<\n>
+exec-once = swww init<\n>
+clas
+cls
+swww img ~/Downloads/itachi-shillouette-in-front-of-the-red-moon.1920x1080.mp4
+swww query
+ffmpeg -i itachi-shillouette-in-front-of-the-red-moon.1920x1080.mp4 -ss 00:00:02 -vframes 1 itachi.png<\n>
+ffmpeg -i itachi-shillouette-in-front-of-the-red-moon.1920x1080.mp4 -ss 00:00:02 -vframes 1 itachi.gif<\n>
+cd py
+ls
+cd Python/
+cls
+cd py
+python test.py
+cls
+python test.py
+cls
+python test.py
+cd re
+sudo systemctl start ollama
+cd re
+cls
+uv run streamlit run app.py
+cd /
+cd etc/
+ls
+ls *lo
+ls loc*
+sudo nvim locale.conf
+date
+nano ~/.config/waybar/config.jsonc<\n>
+cls
+nano ~/.config/hypr/hyprland.conf<\n>
+ls
+pwd
+cd hypr
+ls
+nano ~/.config/hypr/hyprland.conf<\n>
+c
+cnvim
+cd nvim
+cd
+cd .config/nvim/
+ls
+cd lua/
+ls
+c
+cd vim
+cls
+cd lua
+ls
+cd sha
+ls
+c
+cd lua
+ls
+cd sh
+ls
+code .
+cd re
+nvim .
+cd shas
+cd sha
+c
+nano ~/.config/hypr/hyprland.conf
+hyprctl reload
+stty size
+echo $TERM
+echo $TERMINAL
+ps -o comm= -p $PPID<\n>
+cls
+hyprctl activewindow<\n>
+nano ~/.config/ghostty/config<\n>
+nano ~/.config/hypr/hyprland.conf<\n>
+hyprctl reload
+nano ~/.config/alacritty/alacritty.yml<\n>
+gcc
+cls
+mkdir Network
+cd Network/
+cls
+nvim server..c
+ls
+nvim server.c
+gcc --version
+cls
+nvim client.c
+cls
+nvim server.c
+nvim client.c
+nvim server.c
+cd Network/
+gcc server.c -o server
+nvim server . c
+gcc server.c -o server
+gcc client.c -o client
+nvim server.c
+nvim client.c
+cd ne
+./client
+./server
+cd Network/
+cls
+rm -rf .
+cd
+cd ne
+rm -r .*
+rm -r 
+cd
+rm -r Network/.*
+rm -r Network/
+ls
+cls
+mkdir Network && cd Network
+mkdir Network and cd Network
+cls
+cd Network/
+ls
+cls
+cd ne
+gcc server.c -o server
+c
+cd
+cd ne
+gcc server.c -o server
+nvim server.c
+gcc client.c -o client
+./server
+./client
+nvim client.c
+gcc client.c -o client
+gcc server.c -o server
+./server
+cd ne
+cls
+rm -rf *
+cls
+nvim server.cl
+rm -rf *
+cls
+nvim server.c
+nvim client.c
+nvim server.c
+gcc server.c -o server
+gcc client.c -o client
+./server
+./client
+nvim server.c
+gcc server.c -o server
+./server
+nvim server.c
+gcc server.c -o server
+./client
+./server
+nvim server.c
+gcc server.c -o server
+nvim client.c
+./client
+./server
+cd ne
+cd n
+nvim server.c
+nvim client.c
+gcc server.c -o server
+gcc client.c -o client
+./clint
+./client
+./server
+nvim server.c
+gcc server.c -o server
+nvim server.c
+gcc server.c -o server
+nvim server.c
+gcc server.c -o server
+./server
+nvim server.c
+gcc server.c -o server
+nvim client.c
+./client
+./server
+nvim client.c
+gcc server.c -o server
+gcc client.c -o client
+./client
+./server
+gcc client.c -o client
+nvim server.c
+gcc server.c -o server
+./server
+nvim server.c
+gcc server.c -o server
+./client
+./server
+nvim server.cl
+gcc server.c -o serverl
+gcc server.c -o server
+nvim server.c
+nvim client.cl
+nvim client.c
+cls
+:q
+cls
+rm -rf *
+nvim client.c
+gcc client.c -o clientl
+gcc client.c -o client
+nvim client.cl
+nvim server.c
+gcc server.c -o server
+gcc client.c -o client
+./server
+nvim client.c
+gcc server.c -o server
+nvim server.c
+gcc server.c -o server
+./server
+./client
+nvim server.c
+./server
+nvim client.c
+nvim server.c
+gcc server.c -o server
+cls
+gcc client.c -o client
+cls
+./server
+./client
+cls
+nvim server.c
+cls
+nvim client.c
+gcc server.c -o server
+gcc client.c -o client
+cls
+./client
+./server
+nvim server.c
+nvim client.c
+nvim server.c
+gcc server.c -o server
+nvim server.c
+gcc server.c -o server
+gcc client.c -o client
+./server
+./client
+nvim server.c
+nvim client.c
+gcc server.c -o server
+gcc client.c -o client
+./client
+./server
+sudo systemctl start ollama
+ollama list
+sudo systemctl status ollama
+ngrok http 11434
+clear
+c
+curl http://localhost:11434
+ngrok http 11434<\n>
+ngrok http 11434
+cls
+curl https://unjealous-ciliary-muriel.ngrok-free.app/api/tags<\n>
+ngrok http 11434<\n>
+curl http://localhost:11434/api/tags<\n>
+ollama serve
+ngrok http 11434
+clear
+gemini
+cd ne
+cd ne
+nvim server.c
+rm client.cl
+cls
+ls
+cls
+nvim .
+gcc server.c -o server
+gcc client.c -o client
+./client
+./server
+gcc server.c -o server
+gcc client.c -o client
+./server
+./client
+nvim .
+nvim client.c
+gcc client.c -o client
+gcc server.c -o server
+clas
+class
+cls
+gcc server.c -o server
+gcc client.c -o client
+./server
+./client
+gcc server.c -o server<\n>gcc client.c -o client<\n><\n>./server<\n>
+nvim .
+clas
+gcc server.c -o server<\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server<\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server<\n>gcc client.c -o client<\n><\n>./server<\n>
+gcc server.c -o servero<\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server<\n>gcc client.c -o client<\n><\n>./server<\n>
+nvim server.c
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+sudo systemctl start ollama
+cd re
+git status
+cd
+cd Documents/ResumeAnalysis/
+streamlit run app.py
+uv run streamlit run app.py
+cd re
+cat .env
+cd re
+cat .env
+nvim gho
+nvim .config/ghostty/config
+ncim .config/omarchy/current/theme/ghostty.conf
+nvim .config/omarchy/current/theme/ghostty.conf
+nvim .config/ghostty/config
+stty size
+tput cols
+nvim .config/alacritty/alacritty.toml
+rbt
+cd n
+cd
+cd ne
+cls
+cd ne
+cls
+ls
+rm cl*
+rm s*
+cls
+ls
+cls
+nvim client.c
+nvim server.c
+nvim client.c
+cp -r client.c cli.c
+cp -r server.c ser.c
+cls
+ls
+cls
+cd ne
+clsa
+cls
+nvim server.c
+cd ne
+cls
+cd ne
+cls
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+nvim client.c
+nvim ser.c
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cls
+cls
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cls
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cls
+cls
+nvim server.c
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+cls
+cls
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+cls
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+./server
+cls
+cls
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cd ne
+cp -r ser.c server.c
+cp -r cli.c client.c
+cls
+./client
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cd ne
+cls
+gcc server.c -o server <\n>gcc client.c -o client<\n><\n>./server<\n>
+cls
+gcc server.c -o server 
+./server
+gcc client.c -o client
+./client
+./client 8080
+./server 8080
+cls
+cls
+gcc server.c -o server 
+./server
+./server 127.0.0.1
+cls
+gcc server.c -o server 
+./server 127.0.0.1
+cls
+gcc server.c -o server 
+./client
+gcc test.c -o cybercrew
+cls
+rbt
+cd ne
+ls
+cd min
+ls
+git pull
+cd min
+cd ba
+npm run dev
+mvn spring-boot:run
+ls
+ls *config
+git init 
+git add .config
+git status
+git rm .config
+git rm -r .config
+git status
+git rm -r *
+ls
+rm -rf .git
+ls
+cd .config/
+ls
+git init
+git add .
+git remote add origin https://github.com/rishalsha/dotfiles.git
+git commit -m "Initial"
+git push 
+git push
+gh auth
+gh auth login
+git
+'gh<\n>djdj'
+.
+'<\n><\n><\n>'
+git
+git push 
+git branch
+git branch -M main
+git branch 
+git push 
+git auth login
+gh auth login
+git push
+cd .config/
+git status
+git restore hypr/hyprland.conf
+c
+cd hypr
+nvim hyprland.conf
+stty size
+echo $TERM
+nano ~/.config/ghostty/config
+nano ~/.config/hypr/hyprland.conf
+cd min
+code .
+cd min
+code .
+rbt
+cd hy
+cd Network/
+ls
+nvim client.c
+nvim server.c
+nvim client.c
+gcc server.c -o server 
+gcc client.c -o client
+clear
+./client
+./server
+cd ne
+cls
+cd ne
+gcc dvr.c
+./a.out
+cd ne
+nvim lb.c
+cls
+nvim stopnwait.c
+nvim stopserver.c
+nvim stopclient.c
+yay -S lyrebird
+which pipewire 
+sudo pacman -S easyeffects
+q
+exit
+cd ne
+nvim gbnserver.c
+nvim gbnclient.c
+nvim srserver.c
+nvim srclient.c
+nvim srserver.c
+cd ne
+cd ne
+ls
+cat server.c
+cp -r server.c ftpserver.c
+cp -r client.c ftpclient.c
+cls
+cd ne
+info fprintf
+nvim ftpserver.c
+cp -r ftpclient.c timeclient.c 
+cp -r ftpserver.c timeserver.c
+nvi, timeserver.c
+nvim ftpclient.c
+nvim timeclient.c
+man time
+man ctime
+cd ne\
+cd ne
+nvim udpserver.c
+nvim udpclient.c
+mv udpclient.c ~/Network/
+cd ne
+gcc udpserver.c -o server && gcc udpclient.c -o client
+gcc udpserver.c -o server and  gcc udpclient.c -o client
+gcc udpserver.c -o server
+gcc udpclient.c -o client.c
+gcc udpclient.c -o client
+./client
+./server
+clear
+clear
+./server
+clear
+./server
+./client
+cd hypr
+nvim hyprland.conf
+ls
+nvim bindings.conf
+cd hy
+cd Documents/
+cd hyp
+docker ps
+psql
+cd mini
+ls
+cd mini
+cd backend/
+npm run dev
+mvn spring-boot:run
+code .
+..
+code .
+cd /home/rishal/Project-Mini/backend && mvn -q -DskipTests compile
+cd /home/rishal/Project-Mini/backend; mvn -q -DskipTests compile
+git status
+cd /home/rishal/Project-Mini; npm run build
+cls
+cd backend/
+cd /home/rishal/Project-Mini/backend; mvn -q -DskipTests compile
+cd /home/rishal/Project-Mini; npm run build
+mvn spring-boot:run
+npm run dev
+curl -s -i -X POST http://localhost:8080/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_test@example.com","password":"Admin@1234"}'
+cd /home/rishal/Project-Mini/backend; grep -R "spring.jpa.hibernate.ddl-auto\|spring.datasource" -n src/main/resources/application.properties
+curl -s -i http://localhost:8080/api/resume/health
+curl -s -i http://localhost:8080/api/admin/monitor/health
+curl -s -i http://localhost:8080/api/admin/monitor/summary
+cd /home/rishal/Project-Mini/backend; mvn -q -DskipTests compile
+curl -s -i -X POST http://localhost:8080/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_new@example.com","password":"Admin@1234"}'
+curl -s -i -X POST http://localhost:8081/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_new2@example.com","password":"Admin@1234"}'
+curl -s -o /tmp/admin_reg_body.txt -w '%{http_code}' -X POST http://localhost:8081/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_new3@example.com","password":"Admin@1234"}'; echo; echo '---BODY---'; cat /tmp/admin_reg_body.txt | sed -n '1,120p'
+curl -s -o /tmp/admin_reg_body2.txt -w '%{http_code}' -X POST http://localhost:8081/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_new4@example.com","password":"Admin@1234"}'; echo; echo '---BODY---'; cat /tmp/admin_reg_body2.txt
+cd /home/rishal/Project-Mini/backend; mvn -q -DskipTests compile
+curl -s -X POST http://localhost:8081/api/admin/auth/register -H 'Content-Type: application/json' -d '{"name":"Admin User","email":"admin_final@example.com","password":"Admin@1234"}' | jq .
+cd /home/rishal/Project-Mini; npm run build 2>&1 | tail -20
+cd /home/rishal/Project-Mini; npm run build out+err>| tail -20
+docker-compose exec -T postgres psql -U postgres -d portfolio_db -c "DROP TABLE IF EXISTS administrators CASCADE;" 2>&1
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c "DROP TABLE IF EXISTS administrators CASCADE;"
+sleep 2 && pkill -f "java -jar.*portfolio-backend"
+pkill -f "java -jar.*portfolio-backend"
+cd /home/rishal/Project-Mini/backend && java -jar target/portfolio-backend-1.0.0.jar --server.port=8081
+java -jar /home/rishal/Project-Mini/backend/target/portfolio-backend-1.0.0.jar --server.port=8081
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml down
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml up -d
+sleep 3
+java -jar /home/rishal/Project-Mini/backend/target/portfolio-backend-1.0.0.jar --server.port=8081
+docker ps
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c "SELECT version();"
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml down -v
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml up -d
+java -jar /home/rishal/Project-Mini/backend/target/portfolio-backend-1.0.0.jar --server.port=8081
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c "SELECT version();"
+cd /home/rishal/Project-Mini/backend && mvn -q -DskipTests clean package
+mvn -f /home/rishal/Project-Mini/backend/pom.xml -q -DskipTests clean package
+java -jar /home/rishal/Project-Mini/backend/target/portfolio-backend-1.0.0.jar --server.port=8081
+lsof -ti:8081 | xargs kill -9
+cd /home/rishal/Project-Mini/backend; mvn spring-boot:run -Dspring-boot.run.arguments=--server.port=8081
+curl -s -X POST http://localhost:8081/api/admin/auth/register -H "Content-Type: application/json" -d '{"name":"Test Admin","email":"admin_test@example.com","username":"admintest","password":"AdminPass123!@#"}' | jq .
+npm run build -C /home/rishal/Project-Mini 2>&1 | tail -20
+npm run build --prefix /home/rishal/Project-Mini
+cd backend/
+ollama list
+sudo systemctl start ollama
+ollama list
+mvn -f /home/rishal/Project-Mini/backend/pom.xml -q -DskipTests compile
+mvn spring-boot:run
+npm run dev
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c "\dt"
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c '\dt'
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c 'TRUNCATE TABLE administrators, employers, job_recommendations, portfolios, resume_analyses, users RESTART IDENTITY CASCADE;'
+docker-compose -f /home/rishal/Project-Mini/backend/docker-compose.yml exec -T postgres psql -U postgres -d portfolio_db -c "SELECT 'administrators' AS table, COUNT(*) FROM administrators UNION ALL SELECT 'employers', COUNT(*) FROM employers UNION ALL SELECT 'job_recommendations', COUNT(*) FROM job_recommendations UNION ALL SELECT 'portfolios', COUNT(*) FROM portfolios UNION ALL SELECT 'resume_analyses', COUNT(*) FROM resume_analyses UNION ALL SELECT 'users', COUNT(*) FROM users;"
+git -C /home/rishal/Project-Mini status --short
+git -C /home/rishal/Project-Mini branch --show-current
+git -C /home/rishal/Project-Mini remote -v
+git -C /home/rishal/Project-Mini add -A && git -C /home/rishal/Project-Mini commit -m "Add admin role, improve auth UX, and harden resume parsing"
+git -C /home/rishal/Project-Mini add -A
+git -C /home/rishal/Project-Mini commit -m "Add admin module, improve auth UI, harden parsing, and secure DB config"
+git -C /home/rishal/Project-Mini push origin main
+mvn spring-boot:run
+git status
+git add .
+git status
+git add .
+git commit --amend
+git add .
+git commit -m " Add admin module, improve auth UI, harden parsing, and secure DB config"
+git push
+git pull
+git restore 
+git restore .
+git status
+shd
+yay -S balena-etcher
+l
+lll
+ll
+l
+ll
+l
+rbt
+cls
+ls
+rbt
+cat /etc/default/grub
+sudo nvim /boot/limine.conf
+rbt
+mkdir Network and cd Network
+ls
+cls
+cd hypr
+cd .config/
+ls
+cd hypr/hyprland.conf
+ls
+nvim .config/waybar/config.jsonc
+nvim .config/hypr/hyprland.conf
+nvim .config/hypr/input.conf
+hyprctl reload
+nvim .config/hypr/input.conf
+nvim .config/ghostty/config
+hyprctl reload
+ls
+ps -p $PPID -o comm=
+which ghostty
+echo $TERM
+cd .config/hypr/
+ls
+cd bindings.conf
+nvim bindings.conf
+xdg-settings get default-terminal
+xdg-settings --help
+man xdg-settings
+~/.config/nushell/env.nu
+..
+cd nushell/
+ls
+cat env.nu
+nvim env.nu
+echo $TERMINAl
+echo $TERMINAL
+$env.TERMINAL
+ghostty
+nu
+cd .config/ghostty/
+ls
+nvim config
+ghostty
+xdg-default
+ls
+node -v
+gemini
+cd .config/ghostty/
+ls
+nvim config
+hyprctl reload
+ghostty
+nvim config
+cls
+cd .config/ghostty/
+ls
+cat shaders/
+cd shaders/
+ls
+nvim config
+cd .config/ghostty/
+nvim config
+hyprctl reload
+khkdjshfkjdshfksfgs'<\n>djhfh'
+gcc 
+gcc --vetsion
+gcc -v
+python -v
+python --version
+cd .config/ghostty/shaders/
+ls
+cd .config/ghostty/
+nvim config
+nvim cursor_blaze.glsl
+cd ne
+cd Ne
+cd Network/
+cd
+cd ne
+ls
+nvim server.c
+nvim client.c
+cd ne
+gcc server.c -o server  && gcc client.c -o client
+gcc server.c -o server  and gcc client.c -o client
+nvim server.c
+nvim client.c
+gcc server.c -o server  and gcc client.c -o client
+cls
+gcc server.c -o server  and gcc client.c -o client
+gcc server.c -o server  && gcc client.c -o client
+gcc server.c -o server  ; gcc client.c -o client
+ls
+rm client
+rm server
+gcc server.c -o server  ; gcc client.c -o client
+ls
+gcc server.c -o server  ; gcc client.c -o client ; ./s
+cls
+cd ne
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cls
+cls
+cd ne
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cat /sys/power/mem_sleep
+sudo nvim /etc/kernel/
+which mem_sleep
+cat /sys/power/mem_sleep
+cd /sys/power/
+ls
+cat mem_sleep
+cd /etc/kernel/
+ls
+cat install.d/
+cd  install.d/
+ls
+sudo nvim /boot/limine.conf
+cls
+cd
+cd hy
+gemini
+cd py
+mkdir Python
+cd Python/
+cd ne
+cla
+cls
+ls
+cls
+jdjkjd
+wdhjhdcls
+cls
+cd hypr
+ls
+nvim hyprland.conf
+cd hy
+cd h
+nvim input.conf
+nvim hyp
+nvim hyprland.conf
+tmux -h
+tmux --help
+tmux
+tmux ls
+tmux kill-session -t 1
+tmux ls
+tmux kill-server
+tmux
+tmux ls
+java --version
+java
+java --version
+jdk 
+cld
+cls
+java --version
+javac
+mkdir Java;cd Java
+cl
+cls
+javac main.java
+ls
+java A
+cd ne
+ls
+cp server.c basictcpserver.c
+cp client.c basictcpclient.c
+nvim basictcpserver.c
+fz
+ff
+cls
+nvim basictcpclient.c
+cat basictcpclient.c
+cat basictcpserver.c
+cls
+cls
+nvim udpbasicserver.c
+cp basictcpclient.c udpbasicserver.c
+cp basictcpclient.c udpbasicclient.c
+cp basicserver.c udpbasicserver.c
+cp basictcpserver.c udpbasicserver.c
+cl
+cls
+cd ne
+cd ne
+cp udpbasicclient.c client.c
+cp udpbasicserver.c server.c
+gcc 
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+nvim udpbasicserver.c
+nvim udpbasicclient.c
+l==cls
+cls
+./client
+nvim server.c
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+nvim  server.c
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+nvim client.c
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+cls
+nvim  server.c
+nvim client.c
+cla
+cls
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cls
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+cls ; ./server
+cls ; gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+nvim server.c
+nvim client.c
+cp udpbasicserver.c
+nvim udpbasicserver.c
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cls ; gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls; ./client
+cla
+cls
+cls
+nvim udpbasicserver.c
+gcc udpbasicserver.c
+cls
+nvim udpbasicserver.c
+nvim udpbasicclient.c
+cd hy
+ls
+cat autostart.conf
+cat bindings.conf
+cd Downloads/
+ls
+cd wetransfer_d4_2026-03-15_1218/
+ls
+cd d4/
+code . 
+gh  
+gh auth
+gh auth login
+gh
+git
+cls
+gh repo clone https://github.com/rishalsha/Project-Mini.git
+github-cli
+cls
+cd Project-Mini/
+cls
+ls
+npm i
+ls
+cd backenf
+cd backend/
+mvn
+mvn --version
+cls
+mvn clean install -DskipTests
+psql
+mvn spring-boot:run
+nvim
+docker ps
+mv Project-Mini Mini Project
+mv Project-Mini "Mini Project"
+ls
+ls *ject*
+cd `Mini Project/`
+ls
+cd backend/
+mvn spring-boot:run
+psql
+docker ps
+cd ..
+code .
+mvn spring-boot:run
+cd backend/
+mvn spring-boot:run
+code .
+mvn spring-boot:run
+cd /home/rishal/Mini\ Project/backend && mvn spring-boot:run -DskipTests
+cd '/home/rishal/Mini Project/backend'; mvn spring-boot:run -DskipTests
+cd '/home/rishal/Mini Project/backend'; docker compose ps
+cd '/home/rishal/Mini Project/backend'; docker compose up -d postgres
+PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -c "SELECT 1;"
+PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -tc "SELECT 1 FROM pg_database WHERE datname='portfolio_db';" | grep -q 1 || PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -c "CREATE DATABASE portfolio_db;"
+PGPASSWORD=postgres psql -h localhost -U postgres -d postgres -c "CREATE DATABASE portfolio_db;"
+psql --version
+cd '/home/rishal/Mini Project/backend'; mvn spring-boot:run -DskipTests
+ss -ltnp | grep ':5432' || true
+ss -ltnp | grep ':5432' or true
+tmux ls
+tmux a-h
+tmux -h
+tmux -T
+cd mi
+cd ba
+mvn spring-boot:run
+tmux kill-server
+nvim
+gcc --version
+man socket
+man gets
+sudo packman -Syu
+sudo packman -Sy
+sudo pacman -Syu
+cls
+cd .config/
+grep -r "claude" .
+grep -r "claude-caude" .
+grep -r "claude-code" .
+cls
+cd .config/
+cd hy
+cat bindings.conf
+cd hy
+cd mi
+cddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+cls
+ls
+docker ps
+cd backend
+..
+cd
+cd hy
+cd py
+cd ne
+cd hy
+nvim input.conf\
+nvim input.conf 
+foot
+cd hy
+ls
+nvim hyprland.conf
+nvim.
+cl
+cls
+cd hy
+nvim hyprland.conf
+cd ..
+ss e
+which foot
+foot
+cls
+foot ;
+ghostty
+cd /
+cd usr/share/applications/
+ls
+ls | rg "foot"
+nvim .
+cdappl
+cd appl
+cd con
+ls
+nvim xdg-terminals.list
+cd co
+ls 
+ls foo*
+cls
+ls
+cd co
+mkdir foot
+cd foot/
+nvim foot.ini
+cd foo
+nvim
+foot
+cd co
+cd tm
+cd tmux/
+ls
+nvim.
+tmux ls
+tmux kill-server
+cls
+cd co
+nvim tmux/
+tmux ls
+tmux attach
+cls
+tmux ls
+cd etc
+cd /
+cd etc/keyd/
+nvim .
+cd key
+sudo nvim 
+sudo nvim default.conf
+sudo systemctl restart keyd
+wev
+xev
+sudo keyd monitir
+sudo keyd monitor
+clear
+sudo keyd monitor
+gh repo clone https://github.com/muhammad-thaha/Hostel-Mess-Management-System--HMS.git
+gh
+cls
+cd Hostel-Mess-Management-System--HMS/
+nvim .
+tmux ls
+tmux kill-server
+cd Hostel-Mess-Management-System--HMS/
+cls
+ls
+cd backend/
+ls
+npm i
+..
+npm i
+npm run dev
+cd ba
+cd h
+cd hm
+npm run dev
+clear
+clea
+clear
+cd /usr/share/applications/
+clear
+ls
+ls | rg "ghostty"
+clear
+ls | rg "ghostty"
+clear
+cd
+cd .conf
+clear
+ls
+nvim xdg-terminals.list
+ls
+npm run dev
+cd hm
+cd hy
+sudo systemctl restart hyprland
+hyprctl reload
+ps
+docker ps
+cls
+docker ps
+ps -e | rg "post"
+ps -aux | rg "post"
+ps -A
+ps
+ps | rg post
+ps | select name | where name = "postgre"
+ps | select name 
+ps | select name | rg post
+cd hmm
+cd hm
+cd backend/
+npm start
+tmux kill-server
+mongosh
+docker run -d --name mongodb -p 27017:27017 -v mongodb_data:/data/db mongo
+docker ps
+cd hm
+cl
+cls
+code ,
+cd hm
+code .
+npm start
+npm run dev
+cls
+npm run dev
+cls
+npm start
+cd /home/rishal/Hostel-Mess-Management-System--HMS/backend && npm run dev
+curl -s http://localhost:5000/api/health
+curl -s -X POST http://localhost:5000/api/auth/register -H 'Content-Type: application/json' -d '{"name":"Test User","email":"test@example.com","password":"test123","role":"STUDENT","registerNumber":"KNR21CS999","department":"CSE","year":"3rd"}'
+command -v mongod
+command -v mongosh
+command -v docker
+which mongod
+which mongosh
+which docker
+docker ps
+docker ps --format '{{.Names}} {{.Ports}}'
+docker ps
+docker run -d --name mongodb -p 27017:27017 -v mongodb_data:/data/db mongo
+docker start mongodb
+docker ps
+cd hm
+cd backend/
+cd hm
+cd backend/
+cls
+npm start
+cd hm
+cd Hostel-Mess-Management-System--HMS/
+cd backend/
+tmux kill-server
+npm start
+cls
+lsof -i :5000
+pkill 143461 
+lsof -i :5000
+pkill -9 143461 
+lsof -i :5000
+cls
+npm start
+cls
+docker ps
+docker start mongodb
+npm start
+docker ps
+cd hm
+nvim .
+docker start mongodb
+cd hm
+cd ba
+npm start
+cd hm
+cd backend/
+cd hm
+docker ps
+cld
+cls
+ls
+cd backend/
+cat .env
+docker ps
+docker start mongodb
+clear
+docker ps
+docker logs -f models.js
+npm start
+clear
+docker logs -f mongodb
+vlrst
+clear
+2
+clear
+ls
+docker logs -f mongodb
+clear
+docker start mongodb
+docker logs -f mongodb
+clear
+docker ps -a
+docker rm mongo
+docker ps -a
+docker rm 
+docker rm 0b9b2dab16db
+clear
+docker ps -a
+docker stop 05e6498c7287
+docker ps
+docker rm 790d0b03acea
+docker stop 790d0b03acea
+docker rm 790d0b03acea
+clear
+docker ps
+docker run -d --name=mongodb -p 27017:27017 -v mongodb_data:/data/db mongo
+clear
+ls
+docker ps
+npm start
+docker logs -f mongodb
+node seed.js
+docker ps
+cls
+cd hmms
+cd hm
+npm run dev
+cls
+cdhm
+cd  hm
+code .
+docker ps
+docker start postgres
+docker --help
+cls
+docker ps -a
+docker start postgres_db
+cls
+docker stop postgres_db
+cls
+docker start mongodb
+docker ps
+a
+cls
+cd
+cd mini
+mkdir Portfolio
+cd Portfolio/
+cd dow
+ls
+cp  resume.pdf ~/Portfolio/
+cd po
+cls
+ls
+cat resume.pdf
+cls
+cl
+cls
+cd po
+code .
+cd po
+rm resume.pdf
+cp  resume.pdf ~/Portfolio/
+cd do
+cp  resume.pdf ~/Portfolio/
+cd po
+cd hy
+cls
+cd hy
+cd po
+git init 
+git add .
+git commit 
+git remote add origin https://github.com/rishalsha/MyPortfolio.git
+git branch -M main
+git push -u origin main
+nvim .
+git add .
+git commit 
+git push
+code .
+npm i
+npm run build
+cp '/home/rishal/Portfolio/resume.pdf' '/home/rishal/Portfolio/public/Muhammad Rishal P.pdf' && npm run build
+cp '/home/rishal/Portfolio/resume.pdf' '/home/rishal/Portfolio/public/Muhammad Rishal P.pdf'; npm run build
+cd hy
+nvim input.conf
+ls /sys/class/leds/
+cd hy
+nvim 
+cd hy
+nvim
+hyprctl dispatch sendshortcut ALT,left
+hyprctl dispatch sendshortcut ALT LEFT
+hyprctl dispatch sendshortcut ALT LEFT ""
+nvim 
+cd conf
+c nvim/
+cls
+cd nvim/
+ls
+code .
+nvim
+cls
+cd ne
+cd dow
+ls
+cp dvr.c ~/Network/
+cd ne
+cla
+cls
+ls
+nvim dvr.c
+cls
+cd co
+ls
+cd nvim/
+ls
+nvim .
+code .
+nvim  .
+cd nw
+cd ne
+cls
+cd ne
+cp basictcpserver.c server.c
+cp basictcpclient.c client.c
+man write
+info write()
+man atoi
+man atoi()
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cd p
+cd py
+cls
+cd py
+python plot.py
+pip install numpy
+sudo pacman -S numpy
+nvim plot.py
+python plot.py
+pip --version
+sudo pacman -S python-pip
+pip install numpy
+pacman -S python-numpy
+sudo pacman -S python-numpy
+cls
+python plot.py
+sudo pacman -S python-matplotlib
+python plot.py
+cls
+python plot.py
+cls
+python plot.py\
+python plot.py
+cls
+python plot.py
+cd py
+ls
+cd ne
+cls
+cd ne
+cd  ne\
+cd ne
+cls
+gcc dv.c -o dvr
+./dvr
+cd ne
+cat > dv.c
+cls
+ls
+man atoi
+code .
+man accept
+cls
+gcc tcps.c -o s ; gcc tcps.c -o c ; ./s
+clear
+gcc tcps.c -o s ; gcc tcps.c -o c ; ./s
+clear
+gcc tcps.c -o s ; gcc tcps.c -o c ; ./s
+clear
+gcc tcps.c -o  s
+gcc tcpc.c -o c
+clear
+gcc tcpc.c -o c
+./c
+./s
+clear
+gcc tcpc.c -o c
+clear
+gcc tcpc.c -o c
+./c
+./s
+nvim basictcpserver.c
+nvim basictcpclient.c
+cat > dv.c
+cls
+> dv.c
+bash -c > dv.c
+cls
+nvim dv.c
+nvim dvr.c
+nvim lb.c
+cd con
+cd nvim
+ls
+cd sha
+cd nvim
+ls
+cd lua/
+ls
+cd config/
+ls
+nvim keymaps.lua
+cd ..
+ls
+cd shadow/
+ls
+cd remap.lua
+nvim re
+nvim remap.lua
+cls
+cd ne
+cls
+nvim .
+gcc lb.c -o lb
+./lb
+cls
+./lb
+cls
+./lb
+cd ne
+nvim
+gcc lb.c -o lb
+./lb
+nvim
+gcc lb.c -o lb
+./lb
+cd ne
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+1cls
+cls
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+./client
+cls
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+nvim client.c
+nvim  server.c
+cd min
+cd ..
+cp -r `Mini Project/` GeminiMini
+cd Ge
+cd 
+cd GeminiMini/
+code .
+cd /home/rishal/GeminiMini/backend && mvn -q -DskipTests compile
+cd /home/rishal/GeminiMini/backend; mvn -q -DskipTests compile
+cd /home/rishal/GeminiMini
+mv backend/src/main/java/com/portfolio/backend/service/OllamaService.java backend/src/main/java/com/portfolio/backend/service/GeminiService.java
+mv services/ollama.ts services/gemini.ts
+python - <<'PY'
+from pathlib import Path
+# Rename class inside Java service
+p = Path('backend/src/main/java/com/portfolio/backend/service/GeminiService.java')
+s = p.read_text()
+s = s.replace('public class OllamaService', 'public class GeminiService')
+p.write_text(s)
+# Update controller import/type/field names
+p = Path('backend/src/main/java/com/portfolio/backend/controller/ResumeController.java')
+s = p.read_text()
+s = s.replace('import com.portfolio.backend.service.OllamaService;', 'import com.portfolio.backend.service.GeminiService;')
+s = s.replace('private final OllamaService ollamaService;', 'private final GeminiService geminiService;')
+s = s.replace('OllamaService ollamaService,', 'GeminiService geminiService,')
+s = s.replace('this.ollamaService = ollamaService;', 'this.geminiService = geminiService;')
+s = s.replace('ollamaService.parseResume(resumeText);', 'geminiService.parseResume(resumeText);')
+s = s.replace('ollamaService.analyzeResume(resumeText);', 'geminiService.analyzeResume(resumeText);')
+p.write_text(s)
+# Update frontend helper naming/content
+p = Path('services/gemini.ts')
+s = p.read_text()
+s = s.replace('const OLLAMA_URL = "http://localhost:11434/api/generate";', 'const GEMINI_MODEL = (import.meta as any)?.env?.VITE_GEMINI_MODEL || "gemini-2.5-flash";\nconst GEMINI_API_KEY = (import.meta as any)?.env?.VITE_GEMINI_API_KEY || (process as any)?.env?.GEMINI_API_KEY || (process as any)?.env?.API_KEY || "";\nconst GEMINI_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;')
+s = s.replace('const MODEL = "llama3.2:3b";\n', '')
+s = s.replace('using Ollama', 'using Gemini')
+s = s.replace('using Ollama.', 'using Gemini.')
+s = s.replace('Error parsing resume with Ollama:', 'Error parsing resume with Gemini:')
+s = s.replace('Error analyzing resume with Ollama:', 'Error analyzing resume with Gemini:')
+s = s.replace('Ollama API error', 'Gemini API error')
+s = s.replace('const response = await fetch(OLLAMA_URL, {', 'if (!GEMINI_API_KEY) {\n      throw new Error("Missing Gemini API key. Set VITE_GEMINI_API_KEY.");\n    }\n\n    const response = await fetch(GEMINI_URL, {')
+s = s.replace('body: JSON.stringify({\n        model: MODEL,\n        prompt: prompt,\n        stream: false,\n      }),', 'body: JSON.stringify({\n        contents: [{ parts: [{ text: prompt }] }],\n        generationConfig: {\n          responseMimeType: "application/json",\n          temperature: 0.3,\n          topP: 0.95,\n          maxOutputTokens: 8192\n        }\n      }),')
+s = s.replace('let text = data.response || "{}";', 'let text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";')
+p.write_text(s)
+# Update any imports referencing services/ollama.ts
+for file in Path('.').rglob('*'):
+# Broad docs replacement in SRS and README variants
+for rel in ['SRS.md', 'README.md', 'backend/README.md']:
+PY
+pwd
+cls
+echo ok
+cd /home/rishal/GeminiMini; python -c "from pathlib import Path; files=['SRS.md','backend/models.txt']; reps=[('Ollama','Gemini'),('ollama','gemini'),('llama3.2:3b','gemini-2.5-flash'),('http://localhost:11434','https://generativelanguage.googleapis.com'),('https://gemini.ai','https://ai.google.dev')];<\n>for f in files:<\n> p=Path(f); s=p.read_text();<\n> for a,b in reps: s=s.replace(a,b);<\n> p.write_text(s)"
+cd /home/rishal/GeminiMini/backend; mvn -q -DskipTests clean compile
+cd ge
+cd 
+cd GeminiMini/
+ls
+cd backend/
+cd ge
+cd  
+cd GeminiMini 
+cls
+mvn spring-boot:run
+docker ps
+docker ps -a
+docker start postgres_db
+docker ps
+cls
+docker ps
+mvn spring-boot:run
+code .
+cls
+mvn spring-boot:run
+cd mini
+cd backend/
+mvn spring-boot:run
+docker ps
+cd co
+cd h
+cd hy
+cd mi
+zoxide
+cls
+cd 
+cd Hostel-Mess-Management-System--HMS/
+cls
+cd
+cls
+cd
+nvim hyprland.conf
+cls
+cd gh
+cd gh
+cd shaders/
+ld
+nvim .
+nvim .
+cd gemin
+cd backend/
+mvn spring-boot:run
+cd gemi
+npm run dev
+npm i
+cls
+ls
+git statud
+git status
+code .
+cd gem
+cd gemi
+cls
+cd backend/
+mvn spring-boot:run
+docker ps
+docker stop postgres_db
+docker rm postgre_db
+docker ps -a
+docker rm 05e6498c7287
+docker ps -a
+docker volume ls
+docker volume rm backend_pgdata
+docker volume rm 233c0e1b3f44865a66fccf67f4e8b36eede32548a6bd0a30831067e250d52935
+docker volume rm 4698ec8683010eab819b5ae377a9d17d4443e5e10703adc09060ad473a1edef4
+docker volume ls
+docker volume rm 
+docker volume rm 4698ec8683010eab819b5ae377a9d17d4443e5e10703adc09060ad473a1edef4
+docker volume rm 068469508b83a7ec1cec2e9d7bae597a0bd1abca216d72a79b51fe471ef7f1b9
+docker volume ls
+docker ps
+docker ps -a
+docker run -d \<\n>  --name postgres_db \<\n>  -e POSTGRES_USER=postgres \<\n>  -e POSTGRES_PASSWORD=postgres \<\n>  -e POSTGRES_DB=postgres \<\n>  -v backend_pgdata:/var/lib/postgresql/data \<\n>  -p 5432:5432 \<\n>  postgres
+cls
+psql -h localhost -U postgres -d postgres
+docker ps
+docker ps -a
+cls
+docker ps
+docker ps -a
+docker start postgres
+cls
+docker run -d \<\n>  --name postgres_db \<\n>  -e POSTGRES_USER=postgres \<\n>  -e POSTGRES_PASSWORD=postgres \<\n>  -e POSTGRES_DB=postgres \<\n>  -v backend_pgdata:/var/lib/postgresql/data \<\n>  -p 5432:5432 \<\n>  postgres
+cls
+docker ps
+docker ps -a
+docker start postgres_db
+docker os
+docker ps
+cls
+docker ps -a
+docker run postgres_db
+docker start postgres_db
+docker ps
+docker rm postgres_db
+docker run -d \<\n>  --name postgres_db \<\n>  -e POSTGRES_PASSWORD=1234 \<\n>  -p 5432:5432 \<\n>  postgres
+\
+cls
+docker run -d \ --name postgres \ -e POSTGRES_PASSWORD = postgres | -p 5432:5432 \
+docker run -d \ --name postgres \ -e POSTGRES_PASSWORD = postgres | -p 5432:5432 \ postgres
+cls
+docker ps
+bash
+cd gemini
+cd backend/
+cls
+mvn spring-boot:run
+nvim ..
+nvim .
+cd ..
+cd ba
+cd bck
+cd gem
+cd gemi
+cd bq
+cd backend/
+cls
+mvn spring-boot:run
+cd gemin
+cd ..
+mv -r GeminiMini Project
+mv GeminiMini Project
+cd Project/
+cls
+ls
+code .
+cd /home/rishal/Project/backend && docker compose up -d
+cd /home/rishal/Project/backend; docker compose up -d
+docker ps --format 'table {{.Names}}\t{{.Image}}\t{{.Ports}}'
+cd /home/rishal/Project/backend; docker compose ps
+docker inspect postgres --format 'Name={{.Name}} Image={{.Config.Image}} Env={{json .Config.Env}}'
+docker stop postgres; cd /home/rishal/Project/backend; docker compose up -d; docker compose ps
+docker exec postgres_db pg_isready -U postgres -d portfolio_db
+cd /home/rishal/Project/backend; mvn spring-boot:run
+docker ps -a --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+docker logs --tail 80 postgres_db
+docker inspect postgres_db --format '{{json .HostConfig.PortBindings}} {{json .NetworkSettings.Ports}}'
+docker inspect postgres_db --format 'Exposed={{json .Config.ExposedPorts}} NetworkMode={{.HostConfig.NetworkMode}}'
+cd /home/rishal/Project/backend; mvn spring-boot:run
+nc -zv localhost 5432; echo EXIT_LOCAL=$?; nc -zv 127.0.0.1 5432; echo EXIT_IPV4=$?
+python - <<'PY'
+cd /home/rishal/Project/backend; mvn spring-boot:run -DskipTests
+cd /home/rishal/Project/backend; docker compose up -d
+docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+docker exec postgres_db pg_isready -U postgres -d portfolio_db
+ss -ltnp | grep ':5432' || true
+ss -ltnp
+docker ps --format 'table {{.Names}}\t{{.Ports}}'
+cd pr
+cd pro
+cd p
+cd pr
+cd backend/
+npm i
+mvn spring-boot:run
+npm run dev
+cd .
+git status
+cd ..
+ls *git
+rm .git
+rm -rf .git
+git 
+git status
+git init
+git add .
+git commit -m "New Gemini integrated version"
+git remote add origin https://github.com/rishalsha/Mini-Project.git
+git branch -M main
+git push -u origin main
+sudo pacman -S barrier
+yay -Syu
+cls
+QT_QPA_PLATFORM=xcb input-leap
+cd pro
+git push -u origin main
+code .
+cd pr
+cd  jec
+cd je
+cd jec
+cls
+code .
+cd jec
+code .
+docker ps
+npm run build
+cd jec
+cd backend/
+..
+cls
+npm i
+npm run build
+git add -A && git commit -m "UI refinements: Career Assistance styling and admin login signup removal" && git push
+git add -A; git commit -m "UI refinements: Career Assistance styling and admin login signup removal"; git push
+git pull; git push
+cd py
+pyython plot.py
+python plot.py
+cls
+python plot.py
+cls
+python plot.py
+ls
+python plot.py
+cls
+python plot.py
+cd prooje
+cd pro
+cls
+cd backend/
+ls
+cat Dockerfile
+cat docker-compose.yml
+cls
+ls
+cd src/
+cd main/
+cd dow
+cp CloudBro_key.pem ~/
+ssh -i  rishal@135.235.193.19
+ssh   rishal@135.235.193.19
+cls
+cd
+ks
+ls
+ssh   rishal@135.235.193.19
+ssh
+ssh -i ~/ rishal@135.235.193.19
+ls Cl*
+cat CloudBro_key.pem
+cls
+ssh rishal@135.235.193.19
+shh -i ~/CloudBro_key.pem rishal@135.235.193.19
+cl
+cls
+ssh -i rishal@135.235.193.19
+ssh rishal@135.235.193.19
+cls
+ssh -i ~/ rishal@135.235.193.19
+chmod 400 CloudBro_key.pem
+cls
+cd pro
+cd backend/
+cat .dockerignore
+ls
+cd ..
+ls
+cls
+cd nvim
+ls
+cat init.lua
+cd lua/
+ls
+cd shadow/
+ls
+cat init.lua
+cat remap.lua
+cd lua
+cd sh
+cd lua
+ls
+cd shadow/
+ls
+nvim .
+cls
+ssh -i ~/CloudBro_key.pem rishal@135.235.193.19
+clear
+ls
+cat CloudBro_key.pem
+clear
+ls
+cd ..sh
+cd .ssh
+ls
+ssh -i ~/CloudBro_key.pem rishal@135.235.193.19
+clear
+ls
+ssh-keygen -t rsa -b 4096 -C "rishal.p786@gmail.com"
+clear
+ls
+cat id_rsa.pub
+cat id_rsa.pub 
+cat id_rsa.pub | wl-copy 
+wl-parse
+wl-paste
+clear
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDJYg6B18MzSooad0bfp1WSHm6nrD6qXy6+qSL2Ypo4aE4pB2Slg/OB8CIhkFguOZT+3Msyykkm4d+VtZx+65fcxDvfnaCuszBTOH2khvrj3Z8MYA3M/oEgW/3QKrEp1io47ZyW2+vuMkV1D1A8frFzkM44RfqRaoIgWCo6IGmFvf9ZUYMIPWUVaQZhzhzqasZXjOB2tkMIB2pcn9fqdTSU2Y4l7z2Ax1DsCglHIFR4TVIyCr3TOXZLSvzjAZgw+m/n0B8Zbns4netibP10V/zfM7IZKu6vjG3+7rj6EwIsRAbzCpq83btxqXLpssiPuGNQNDgU2djHOk4aTOmMySgDJ6Zhz23CsjVtNda2WbNq7yV80uye6QfnRADTRqlxeTa3slXiVXYZyutZq6W77MhqCN/2X3whe/QUVYbkmTOwmqUNVSx5kN57iE8F5HYi55ZrPVQ6LGN2pAQ8GGk7yzv0ANIyzrGaMTxP6LaUpd5XW/ry/XGeycqb5b9GaXh+ejxfRz2KgwpuMoxPDpjQCkSFI2GQADqmeqCsbs3GA4yTVgG8Hqf4Ij9QQ7CMDIy6sh04GViB4+L2QOM6y2EifnhzRGQF39yTwkHD0XsZ0V3epZkhi3Y0fvJzTc8aVc3LqqIiakVlsmZQRjYBjfPKZdNDFUtAF4n39adLBAuH+CHE3Q== rishal.p786@gmail.com<\n>
+clear
+btop
+clear
+ssh rishal@135.235.193.19
+clear
+ls
+cat id_rsa | wl-copy 
+cat id_rsa
+cat id_rsa | wl-copy 
+clear
+ls
+dolphin
+cd dow
+cp AzureServer_key.pem ~/
+cd Portf
+ls
+cd ..
+rm Portfolio/
+rm -rf Portfolio/
+cd abda
+cd Downloads/
+mv abda-sajjad-portfolio ~/Portfolio
+cls
+cd Port
+git init
+git add .
+git commit -m "V1"
+npm i
+mkdir .ssh
+cp AzureServer_key.pem ~/.ssh/
+cd .ssh
+mv AzureServer_key.pem id_rsa
+cd ..
+cls
+ssh rishal@20.244.45.142
+ls
+ls a*
+ls A*
+ssh -i AzureServer_key.pem rishal@20.244.45.142
+cls
+cd .ssh
+ls
+cd ..
+ssh rishal@20.244.45.142
+ssh -i ~/.ssh/id_rsa rishal@20.244.45.142
+ssh-add -l
+chmod 700 ~/.ssh<\n>chmod 600 ~/.ssh/id_rsa<\n>chmod 644 ~/.ssh/id_rsa.pub
+ssh rishal@20.244.45.142
+npm run dev
+nvim .
+npm run dev
+git status
+git add .
+cat .gitignore
+cat .env
+git commit -m "V1"
+git remote add origin https://github.com/abdasajjad/Portfolio.git
+git checkout -b rishal
+git add .\
+git add .
+git commit -m "V1"
+git push origin rishal
+cls
+cs ne
+cd ne
+nvim gbnclient.c
+nvim gbnserver.c
+gcc gbnserver.c -o gbns ; gcc gbnclient.c -o gbnc ; ./gbns
+./gbnc
+ssh azurse-server
+ls
+cd .ssh
+ls
+cat config
+cd ..
+cls
+ssh azurse-server
+cls
+ssh azure server
+cd proj
+ls
+cd backend/
+mvn spring-boot:run
+ls
+cd ..
+ls
+cat .env
+cd backend/
+ls
+cls
+cd ..
+ls
+cd backend/
+ls
+cat README.md
+docker ps
+cls
+cd proj
+ls
+cd ba
+ls
+mvn spring-boot:run
+docker ps
+docker stop 290bb477c76a
+docker ps
+clear
+mvn spring-boot:run
+nvi m.
+nvim .
+cls
+mvn spring-boot:run
+cls
+docker start postgres_db
+mvn spring-boot:run
+nvim .
+mvn spring-boot:run
+nvim .
+cat .env
+mvn spring-boot:run
+docker ps
+nvim .env
+mvn spring-boot:run
+rm -r .envm
+rm -r .env
+cls
+mvn spring-boot:run
+cat > .env
+nvim .env
+mvn spring-boot:run
+nvim .env
+mvn spring-boot:run
+nvim .env
+mvn spring-boot:run
+nvim .
+nvim .env
+code .
+mvn -DskipTests compile
+mvn spring-boot:run
+git status
+cd ..
+cat .gitignore
+git add .
+git push
+git status
+git status --short && git branch --show-current
+cd /home/rishal/Project; git status --short; git branch --show-current
+cd /home/rishal/Project; git commit -m "Improve error handling and Supabase DB diagnostics"; git push
+cd proj
+cd b
+cat .e
+cat .env
+cd ..
+ls
+ls *env*
+ssh azure-server
+cd backend/
+cd ..
+mv backend/.env .
+ls
+cd backend/
+mvn spring-boot:run
+nvim src/main/resources/application.properties
+docker stop postgres_db
+docker ps
+mvn spring-boot:run
+cd .ssh
+ls
+cat config
+cd
+ls .ssh/
+cls
+cd .ssh/
+ls
+cat conf
+cat config
+shd
+omarchy-theme-install https://github.com/JJDizz1L/aetheria.git
+nvim 
+cls
+cd min
+ls
+npm run dev
+cls
+nvim .
+cat > .env
+cls
+nvim .env
+cat .env
+nvim
+npm run dev
+cls
+gemini
+cls
+cd ..
+ls *je*
+cd  Project/
+ls
+nvim .
+npm run dev
+ls
+nvi m
+nvim .
+nvim .env
+npm run dev
+gemini
+code .
+curl -sS -i http://20.244.45.142:8080/api/resume/health
+curl -sS -i --max-time 20 http://20.244.45.142/api/resume/health
+curl -sS -I http://localhost:3502/
+npm run build
+curl -sS -i -H "Origin: http://localhost:3502" http://20.244.45.142/api/resume/health
+curl -sS -i -H "Origin: http://localhost:5173" http://20.244.45.142/api/resume/health
+npm run dev
+cd proj
+npm run dev
+cd dow
+gcc `gbnclient (1).c` -o client &; gcc gbnclient.c -o client ; ./server
+cd dow
+cd downl
+cd hyp
+nvim looknfeel.conf
+cd hy
+ls
+..
+ls
+cd hy
+s
+ls
+cat *
+cd hy
+cat *.*
+cd ..
+cd nvim
+ls
+nvim .
+gemini
+cls
+cd py
+s
+ls
+cls
+cd py
+ls
+mv plot.py main.py
+cls
+ls
+nvim .
+cls
+gemini
+cls
+cd nvim
+gemini
+cd nbim
+cd nv
+nvim 
+ssh azure-server
+cls
+mkdir Leetcode
+cd Leetcode/
+cls
+cd le
+nvim .
+ls
+nvim .
+nvim 168.py
+la
+cd nvim
+ls
+cd lua/
+ls
+cd shadow/
+ls
+rm *
+ls
+nvim 168.py
+cd .co
+ls
+cd prime
+cd nvim
+cls
+cd ..
+ls
+cd ..
+grep "nvim-prime"
+cls
+cd dotf
+cdla
+cd lcode
+cls
+cd le
+python 168.py
+nvim .
+lcode
+cls
+git status
+cd config/
+ls
+cd ..
+git status
+cd hy
+sudo pacman -S omarchy
+sudo pacman -S omarchy-base omarchy-desktop omarchy-apps
+pacman -Ss omarchy
+cd .co
+git status
+git init
+git status
+git add .
+rm .git/
+rm -rf .git/
+cls
+cd nvim
+cd lua
+ls
+cd shadow
+ls
+nvim remap.lua
+cd hy
+nvim bindings.conf
+nvim bindings.conf.bak
+nvim bindings.conf
+nvim hyprland.conf
+fastfwtch
+fastfetch
+git status
+git statusls
+ls
+cd cd
+ls
+cd ..
+rm cd
+ls
+cd config-backed
+mkdir confback
+git clone https://github.com/rishalsha/Omarchy.git .
+git clone https://github.com/rishalsha/Omarchy.git ~/config-backed
+ls
+cd config-backed
+ls
+mv nvim ~/.config/
+mv -f nvim ~/.config/
+mv -rf nvim ~/.config/
+cp -rf nvim ~/.config/
+nvim 
+cd co
+cd ba
+cd ed
+cls
+cp -rf hypr ~/.config/
+cd shadow
+ls
+nvim remap.lua
+cd ed
+ls
+cp -rf ghostty/ ~/.config/
+nvim bindings.conf
+cls
+ls
+ssh azure-server
+cls
+cd ede
+cd ed
+cp -rf waybar/ ~/.config/
+cls
+cd hy
+ls
+nvim looknfeel.conf
+cd back
+cd ed
+ls
+cat .git
+cat .gitignore
+cd ..
+cd hy\
+cd hy
+nvim.
+nvim .
+nvim input.conf
+cd hyprland.conf
+cd hy
+cd  ..
+cd way
+cd waybar/
+ls
+cd w
+cd wa
+ls
+cd bar
+nvim .
+cd bar
+cd ba
+cd ar
+cls
+code .
+command -v omarchy-launch-floating-terminal-with-presentation && command -v omarchy-launch-or-focus
+grep -R "launch-floating-terminal-with-presentation" -n ~/.local/share/omarchy ~/.config/omarchy 2>/dev/null | head -n 20
+command -v omarchy-launch-floating-terminal-with-presentation; command -v omarchy-launch-or-focus
+cat $(which omarchy-launch-floating-terminal-with-presentation) | head -n 120
+which omarchy-launch-floating-terminal-with-presentation; which omarchy-launch-or-focus
+cat (which omarchy-launch-floating-terminal-with-presentation) | head -n 120
+ls ~/.local/share/omarchy/bin | grep floating
+cat ~/.local/share/omarchy/bin/omarchy-launch-floating-terminal-with-presentation | head -n 120
+ls ~/.local/share/omarchy/bin | grep 'omarchy-launch-'
+cat ~/.local/share/omarchy/bin/omarchy-launch-or-focus-tui | head -n 160
+cat ~/.local/share/omarchy/bin/omarchy-launch-tui | head -n 160
+omarchy-restart-waybar
+cat ~/.local/share/omarchy/bin/omarchy-launch-or-focus | head -n 220
+grep -R "org\.omarchy\.|float|btop|Alacritty" -n ~/.config/hypr ~/.local/share/omarchy/default/hypr 2>/dev/null | head -n 200
+grep -R 'org.omarchy.|float|btop|Alacritty' -n ~/.config/hypr ~/.local/share/omarchy/default/hypr | head -n 200
+ls ~/.config/hypr; ls ~/.local/share/omarchy/default/hypr
+cat ~/.local/share/omarchy/default/hypr/windows.conf | head -n 240
+cat ~/.local/share/omarchy/default/hypr/apps.conf | head -n 240
+cat ~/.local/share/omarchy/default/hypr/apps/terminals.conf | head -n 280
+which alacritty
+omarchy-restart-waybar
+cd hy
+nvim hyprland.conf
+ls
+mkdir Pulls
+cd pu
+cd Pulls/
+cls
+gh repo  clone https://github.com/shadowmkj/lcode.git
+ls
+cd lcode/
+ls
+go build -o lcode main.go
+bat
+cls
+bat 
+bat
+cls
+go
+go -v
+go --version
+go -v
+golang -v
+cls
+ls
+lcode
+cls
+ls
+cls
+ls
+go build -o lcode main.go
+go install
+go build -o lcode main.go
+lcode
+ls
+cat README.md
+./lcode
+lcode
+cls
+cd pulls
+gh repo clone https://github.com/abdasajjad/Mini-Project.git
+cd Mini-Project/
+ls
+code .
+cd /home/rishal/Pulls/Mini-Project; find . -maxdepth 3 -mindepth 1 | head -200
+cd /home/rishal/Pulls/Mini-Project; git status --short --branch; git remote -v
+cd /home/rishal/Pulls/Mini-Project; git ls-tree --name-only -r HEAD | head -100
+cd /home/rishal/Pulls/Mini-Project; git ls-tree HEAD
+cd /home/rishal/Pulls/Mini-Project; git ls-tree HEAD:AI_Image
+cd /home/rishal/Pulls/Mini-Project; git submodule update --init --recursive
+cd /home/rishal/Pulls/Mini-Project; ls; ls .gitmodules
+cd /home/rishal/Pulls/Mini-Project; git config --get-regexp '^submodule\..*\.(url|path)$'
+cd /home/rishal/Pulls/Mini-Project; git log --oneline -- .gitmodules | head -20
+cd /home/rishal/Pulls/Mini-Project; git log --oneline --max-count 10
+cd /home/rishal/Pulls/Mini-Project; git branch -r
+cd pulls
+rm Mini-Project/
+rm -rf Mini-Project/
+cls
+cd pulls
+cls
+gh repo clone
+gh repo clone https://github.com/abdasajjad/Internship-management-system.git
+cd pulls
+ls
+cd Internship-management-system/
+code .
+cd /home/rishal/Pulls/Internship-management-system/server; npm run dev
+cd /home/rishal/Pulls/Internship-management-system/client; npm run dev
+cd /home/rishal/Pulls/Internship-management-system/server; npm install
+cd /home/rishal/Pulls/Internship-management-system/client; npm install
+curl -sS http://localhost:5000/ | head -c 200
+docker ps
+docker start mongodb
+docker --version; docker ps --format '{{.Names}}\t{{.Image}}\t{{.Ports}}'
+docker ps --filter name=mongodb --format '{{.Names}} {{.Status}} {{.Ports}}'; docker logs --tail 50 mongodb
+ss -ltnp | grep ':5000' || true
+ss -ltnp | grep ':5000'
+curl -i -s http://localhost:5000/api/internships | head -n 20
+curl -i -s -X POST http://localhost:5000/api/auth/login -H 'Content-Type: application/json' -d '{"email":"test@example.com","password":"test123"}' | head -n 40
+kill 186389; cd /home/rishal/Pulls/Internship-management-system/server; npm run dev
+ss -ltnp | grep ':5000'
+curl -i -s -X POST http://localhost:5000/api/auth/login -H 'Content-Type: application/json' -d '{"email":"test@example.com","password":"test123"}' | head -n 30
+docker ps
+docker ps -a --filter name=mongodb --format '{{.Names}}\t{{.Status}}\t{{.Ports}}\t{{.Image}}'
+docker logs --tail 120 mongodb
+docker inspect mongodb --format 'status={{.State.Status}} exit={{.State.ExitCode}} oom={{.State.OOMKilled}} err={{.State.Error}} finished={{.State.FinishedAt}}'
+docker start mongodb
+docker ps --filter name=mongodb --format '{{.Names}}\t{{.Status}}\t{{.Ports}}'; ss -ltnp | grep ':27017'
+curl -i -s -X POST http://localhost:5000/api/auth/login -H 'Content-Type: application/json' -d '{"email":"test@example.com","password":"test123"}' | head -n 30
+ss -ltnp | grep ':5000' | sed -E 's/.*pid=([0-9]+).*/\1/' | head -n 1
+kill 187356
+cls
+docker inspect mongodb --format '{{range .Config.Env}}{{println .}}{{end}}' | grep MONGO_INITDB
+docker ps\
+docker ps
+docker ps\
+docker ps
+cls
+docker ps
+docker start mongodb
+docker ps
+docker start mongodb
+docker ps
+cd py
+python main.py
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+gh repo clone https://github.com/abdasajjad/Mini-Project.git
+ls
+cd `Mini Project/`
+ls
+cd ..
+l
+ls
+ls *ject*
+cd `Mini Project/`
+ls
+..
+cd Mini-Project/
+ls
+..
+rm -rf `Mini Project/`
+ls
+cd Mini-Project/
+docker ps
+cls
+ls
+cls
+..
+rm -rf Mini-Project/
+cls
+clear
+clss
+cls
+gh repo clone https://github.com/abdasajjad/Mini-Project.git
+git clone -b dev https://github.com/abdasajjad/Mini-Project.git 'Internship Management System'
+cls
+cd `Internship Management System/`
+ls
+cd backend
+v .
+config nu
+cls
+v .
+fastfetch
+curl -s http://localhost:5000/api/health
+cls
+cd;lc
+ldc'<\n>sd<\n>cl<\n><\n><\n>;<\n>'
+cls
+clear
+hopr main
+cd pulls
+gh repo clone https://github.com/shadowmkj/hopr.git
+cd hopr/
+cls
+ls
+cargo -r build
+cargo build -r
+cd nv
+cls
+cd pulls
+ls
+cd hopr/
+ls
+cd target/
+ls
+cd release/
+ls
+mv hopr /usr/bin/
+sudo mv hopr /usr/bin/
+cls
+hopr 
+cls
+confi
+config nu
+cls
+vim main.c
+cls
+ls
+cls
+dc hy
+cd hy
+ncim bindings.conf
+nvim hyprland.conf
+omarchy-theme-install https://github.com/ShehabShaef/omarchy-drac-theme
+fastfetch
+cd gh
+ls
+v config
+fastfetch
+cd gh
+nvim .
+cls
+cd .ss
+ls
+vim .
+cls
+ls
+ls *ject*
+cd Project/
+ls
+git fetch
+git status
+git dif
+git diff
+fd "omarchy-theme"
+fd omarchy-drac-theme .
+man fd
+ls
+fd SRS
+fd SRS ~
+fd omarchy-drac ~
+fd omarchy ~
+fd omarchy-drac /
+fd Drac /
+cls
+cd
+cd Pr
+ls
+cs
+cd Proj
+cls
+l
+cd backend/
+cd ..
+cat .env
+cp .env backend/
+cd backend/
+ls
+mvn spring-boot:run
+cd ..
+git log
+ls
+cd P
+cd Pro
+ls
+tmux ls
+tmux attach 1
+cls
+cd pro
+cd ba
+ls
+mvn spring-boot:run
+cd proj
+ls
+cat .env
+ssh azure-server
+nvim 
+tmux kill-server
+cld
+cls
+tmux ls
+tmux kill-server
+cd hy
+nvim bindings.conf
+cls
+cd pro
+cat .env
+cls
+ssh azure-server
+cd ss
+ls
+cat AzureServer_key.pem
+clear
+ls
+cat config
+cd
+cls
+curl http://20.244.45.142:8080/api/resume/health
+ssh azure-server
+ssh azure-server
+clear
+cd `Internship Management System/`
+git fetch
+git diff
+clear
+ls
+docker ps
+docker ps -a
+docker 
+docker rm mongodb
+docker rm mongodb_db
+docker  ps -a
+clear
+sudo pacman -S --needed git base-devel<\n><\n>git clone https://aur.archlinux.org/yay.git<\n>cd yay<\n>makepkg -si
+c
+opencode 
+cleas
+clr
+cls
+c
+cls
+c
+tmux kill-server
+clear
+cd bck
+cd backend
+ssh azure-server
+clear
+curl http://20.244.45.142:8080/api/resume/health
+clear
+cd py
+v main
+ks
+ls
+cls
+config nu
+vim main
+cls
+ls
+vim main.py
+python main.py
+sudo pacman -S python-pandas
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+:w
+cls
+python main.py
+python main.pycls
+cls
+python main.pycls
+cls
+python main.py
+cl
+cls
+python main.py
+cls
+python main.py
+vim mai
+python main.py
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+ssh azure-server
+python main.py
+cls
+python main.py
+cls
+python main.py
+cls
+cat main.py
+cls
+vim mi
+cls
+vim mai
+cls
+cd 
+cls
+cd py
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+cd py
+cls
+cd pro
+ls
+cd ..
+cd in
+cls
+ls
+cls
+cd ..
+ls
+rm Internship-management-system/
+rm -rf Internship-management-system/
+cls
+ls
+cls
+ls
+cls
+ls
+cls
+ls
+cls
+cd pulls
+git clone -b https://github.com/abdasajjad/Mini-Project.git
+cls
+git clone -b dev https://github.com/abdasajjad/Mini-Project.git AbdasProject
+cls
+ls
+cd AbdasProject/
+ls
+cs
+cls
+ls
+cd backend/
+ls
+cat .env
+nvim .
+cat .env
+nvim .
+npm run dev
+npm i
+cd ..
+npm i
+ls
+cd frontend/
+ls
+npm i
+cd ..
+cd backend/
+npm run dev
+cat .env
+cls
+docker stop mongodb<\n>docker rm mongodb
+docker volume rm mongodb_data
+docker run -d \<\n>  --name mongodb \<\n>  -p 27017:27017 \<\n>  -v mongodb_data:/data/db \<\n>  -e MONGO_INITDB_ROOT_USERNAME=admin \<\n>  -e MONGO_INITDB_ROOT_PASSWORD=password \<\n>  mongo
+cls
+npm run dev
+cd abd
+code .
+docker ps
+cd b
+cd ab
+cls
+cd backend/
+npm run dev
+cls
+docker ps
+docker ps -a
+docker start 3744bdc2c166
+cd abd
+cd ab
+code .
+cd abd; code .
+cd /home/rishal/Pulls/AbdasProject ; docker compose up -d
+ss -ltnp | grep ':5000' | cat
+curl -sS http://localhost:5000/ | head -n 20
+docker ps
+pid=$(ss -ltnp | awk '/:5000 / {print $NF}' | sed -n "s/.*pid=\([0-9]\+\).*/\1/p" | head -n1); if [ -n "$pid" ]; then kill "$pid"; fi; sleep 1; ss -ltnp | grep ':5000' | cat
+fuser -k 5000/tcp; ss -ltnp | grep ':5000' | cat
+curl -sS http://localhost:5000/ | cat
+curl -sS -I http://localhost:5173/ | head -n 5
+cd /home/rishal/Pulls/AbdasProject; git check-ignore -v backend/.env frontend/.env .env | cat
+cd /home/rishal/Pulls/AbdasProject; git check-ignore -v backend/.env backend/.env.local frontend/.env .env backend/.env.example frontend/.env.example | cat
+cd /home/rishal/Pulls/AbdasProject; git status --short --branch
+cd /home/rishal/Pulls/AbdasProject; git remote -v | cat
+cd /home/rishal/Pulls/AbdasProject; git branch --all | cat
+cd /home/rishal/Pulls/AbdasProject; rm -f backend/uploads/*.pdf; ls -1 backend/uploads | cat
+cd /home/rishal/Pulls/AbdasProject; rm -f backend/uploads/*.pdf
+cd /home/rishal/Pulls/AbdasProject; git status --short | cat
+cd /home/rishal/Pulls/AbdasProject; git add -A; git status --short | cat
+cd /home/rishal/Pulls/AbdasProject; git commit -m "Fix JSON error responses, add local .env to gitignore, improve setup README<\n><\n>- Convert all backend 500 error responses from plain text to JSON format<\n>- Add safe JSON parsing in frontend to handle non-JSON responses gracefully<\n>- Add .env and **/.env patterns to root gitignore<\n>- Add upload PDF ignore pattern to prevent checked-in user files<\n>- Replace outdated README with accurate setup guide for backend/frontend structure<\n>- Include MongoDB setup options (local and Docker Compose)<\n>- Add troubleshooting and scripts reference<\n>- Clean up obsolete setup documentation files"
+cd /home/rishal/Pulls/AbdasProject; git push origin dev
+docker ps
+cd abs
+cd abd
+cd backend/
+cd abd
+cd fr
+npm run dev
+npm run dev
+cls
+cls
+docker ps
+:q
+cls
+cd proj
+cd backend/
+cd pro
+cls
+cd pro
+code .
+cd pro
+cd backend/
+docker ps
+mvn spring-boot:run
+cat .env
+cd pro
+ls
+cd proj
+code .
+cd proj
+cd backend/
+cd proj
+cls
+code .
+mvn spring-boot:run
+npm run dev
+cd ..
+cat *.env.*
+cat .env
+cls
+curl -s -i https://mini-project-backend-75im.onrender.com/health 2>&1 | head -20
+curl -v https://mini-project-backend-75im.onrender.com/health 2>&1 | head -30
+cd AbdasProject/
+abd
+cd abd
+npm run dev
+cd abbd
+cd abd
+cd frontend/
+cd abd
+cd backend/
+cd ..
+cd frontend/
+npm run dev
+npm run dev
+npm run dev
+cd abd
+cd frontend/
+cd abs
+cd ab
+cd backend/
+cls
+cd pro
+ls
+cd backend/
+cls
+npm run dev
+cd proj
+code .
+mvn spring-boot:run
+cls
+npm run dev
+cd backend/
+ls
+cat .env
+rm .env
+cls
+rm .env
+cd proj
+code .
+mvn spring-boot:run
+npm run dev
+cd /home/rishal/Project/backend && mvn clean build 2>&1 | head -50
+cd /home/rishal/Project/backend; mvn clean build 2>&1 | head -100
+cd /home/rishal/Project/backend; mvn clean spring-boot:run
+curl -v http://localhost:8080/api/resume/health
+curl -v -X POST http://localhost:8080/api/resume/clear-and-reanalyze -F "text=test resume"
+ps aux | grep java
+ps | grep java
+kill 479521
+mvn spring-boot:run
+cd /home/rishal/Project/backend; mvn spring-boot:run 2>&1 | tee backend.log
+sleep 3; curl -v http://localhost:8080/api/resume/health
+sleep 3sec; curl -v http://localhost:8080/api/resume/health
+curl -X POST http://localhost:8080/api/resume/parse
+curl -v http://localhost:8080/api/resume/parse -F "text=hello"
+psql -U postgres -h localhost -d portfolio_db -c "SELECT 1"
+docker ps
+sleep 2sec; curl -s http://localhost:8080/api/resume/health
+timeout 3 curl -v -X POST http://localhost:8080/api/resume/clear-and-reanalyze -F "text=hello"
+git log
+cd proj
+git log
+git reflog
+sleep 3sec; curl -s http://localhost:8080/api/resume/health
+timeout 15 curl -v -X POST http://localhost:8080/api/resume/clear-and-reanalyze -F "text=John Doe is a software engineer with 5 years experience in Python and Java"
+sleep 3sec; curl -s http://localhost:8080/api/resume/health
+timeout 60 curl -s -X POST http://localhost:8080/api/resume/clear-and-reanalyze -F "text=John Doe is a software engineer with 5 years experience in Python and Java" | head -200
+git remote -v
+cd proj
+git remote -v
+git status
+git reflog
+git checkout 4d69a95
+git restore .
+cls
+git status
+git checkout 4d69a95
+cls
+cd proj
+cd backend/
+cat .env
+cd ..
+cat .env
+cd backend/
+ls
+cat .env
+cd pr
+cd backend/
+cat .env
+cd ..
+code .
+cd /home/rishal/Project/backend; mvn -q -DskipTests compile
+npm run dev
+mvn spring-boot:run
+cd proj
+git add .
+git cimmit -m "Gemini Version with User Deletion Fix"
+git commit -m "Gemini Version with User Deletion Fix"
+git push -u origin main --force
+cd proj
+cd pro
+cd backend/
+cd  pro
+git status
+git branch
+git push -u origin main
+git log
+cd abd
+code .
+cd abd
+cd frontend/
+cls
+npm run dev
+cd ba
+cd b
+cd ba
+cls
+npm run dev
+npm run dev
+clls
+cls
+cd /home/rishal/Pulls/AbdasProject/frontend; npm run lint
+cd /home/rishal/Pulls/AbdasProject/backend; node -e "require('./server'); setTimeout(() => process.exit(0), 1000)"
+cd /home/rishal/Pulls/AbdasProject; mv backend/.env .env
+cd /home/rishal/Pulls/AbdasProject; if [ -f backend/.env ] && [ ! -f .env ]; then mv backend/.env .env; elif [ -f backend/.env ] && [ -f .env ]; then cp backend/.env .env.migrated-backup; rm backend/.env; fi; ls -a
+npm run dev
+cd /home/rishal/Pulls/AbdasProject/backend; node -e "const path=require('path'); const dotenv=require('dotenv'); const mongoose=require('mongoose'); dotenv.config({path:path.resolve(__dirname,'../.env')}); const Internship=require('./models/Internship'); const Application=require('./models/Application'); (async()=>{ await mongoose.connect(process.env.MONGO_URI); const beforeI=await Internship.countDocuments(); const beforeA=await Application.countDocuments(); const delA=await Application.deleteMany({}); const delI=await Internship.deleteMany({}); const afterI=await Internship.countDocuments(); const afterA=await Application.countDocuments(); console.log(JSON.stringify({before:{internships:beforeI,applications:beforeA},deleted:{internships:delI.deletedCount,applications:delA.deletedCount},after:{internships:afterI,applications:afterA}},null,2)); await mongoose.disconnect(); })().catch(async(e)=>{ console.error(e); try{await mongoose.disconnect();}catch{} process.exit(1); });"
+cd /home/rishal/Pulls/AbdasProject; find backend/uploads -type f | wc -l
+cd /home/rishal/Pulls/AbdasProject/backend; node -e "const path=require('path'); const dotenv=require('dotenv'); const mongoose=require('mongoose'); dotenv.config({path:path.resolve(__dirname,'../.env')}); const User=require('./models/User'); const Internship=require('./models/Internship'); const Application=require('./models/Application'); (async()=>{ await mongoose.connect(process.env.MONGO_URI); const users=await User.countDocuments(); const internships=await Internship.countDocuments(); const applications=await Application.countDocuments(); console.log(JSON.stringify({users,internships,applications},null,2)); await mongoose.disconnect(); })().catch(async(e)=>{console.error(e); try{await mongoose.disconnect();}catch{} process.exit(1);});"
+python3 - <<'PY'
+from pathlib import Path
+base = Path('/home/rishal/Pulls/AbdasProject/backend/uploads')
+if not base.exists():
+files = [p for p in base.rglob('*') if p.is_file()]
+for f in files:
+remaining = [p for p in base.rglob('*') if p.is_file()]
+print({'deleted': len(files) - len(remaining), 'remaining': len(remaining)})
+PY
+cls
+cls
+cd /home/rishal/Pulls/AbdasProject; git remote -v; git branch --show-current; git status --short
+cd /home/rishal/Pulls/AbdasProject; git remote -v
+cd /home/rishal/Pulls/AbdasProject; git branch --show-current
+cd /home/rishal/Pulls/AbdasProject; git add -A; git commit -m "chore: overwrite target repo with current project state"; git remote remove origin; git remote add origin https://github.com/abdasajjad/Internship-management-system.git; git remote -v; git push -u origin dev:main --force
+git status
+git add .
+npm run dev
+cls
+npm run dev
+git commit -m "Fix caching statistics on analysis"
+npm run dev
+clear
+git commit -m "Added Proper Notification Handling "
+git add .
+git commit -m "Added Proper Notification Handling "
+git push -u origin main
+git remote -v
+git push -u origin main
+git branch -v
+git push -u origin dev:main
+gti branch
+git branch
+git branch -M main
+git branch
+cls
+clear
+git push -u origin main
+cd .c
+git status
+git init
+git add nvim/*
+git add hypr/*
+cls
+rm -rf .git/
+cls
+git status
+cls
+cd project
+ls
+cd backend
+code .
+git status
+git log
+git -C /home/rishal/Project status --short
+cd projec
+ccd proj
+cd proj
+cls
+git restore .
+cd backend/
+mvn spring-boot:run
+cd ..
+cd backend/
+cat .env
+mvn spring-boot:run
+npm run dev
+mvn clean install -DskipTests
+docker ps
+cat .env
+cd ..
+cat .env
+mvn spring-boot:run
+cd proj
+git log
+git checkout f8ccfa72f47fe9fb87065410029eb85af277f883
+cd
+cd proj
+cd backend/
+mvn spring-boot:run
+docker ps
+cd ..
+code .
+cd /home/rishal/Project/backend; mvn spring-boot:run
+lsof -i :8080 | head -20
+mvn spring-boot:run
+kill 751884
+cd proj
+git status
+git log
+cd backend/
+cd proj
+code .
+cd proj
+cd prooj
+cd pro
+cd backend/q
+cd backend 
+npm run dev
+mvn spring-boot:run
+cls
+cls
+cd proj
+cls
+cd project
+cd backend/ 
+..
+cd -rf  Project ProjectOffline
+cp -rf Project ProjectOffline
+cls
+cd proj
+code .
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project/backend; mvn -q -DskipTests compile
+cd py
+nvim .
+python main.py
+nvim .
+python main.py
+python
+cls
+sudo pacman -S python-tkinter
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project/backend; mvn -q -DskipTests compile
+cd /home/rishal/Project; git status --short; git branch --show-current; git remote -v
+cd /home/rishal/Project; git branch --show-current; git add .env App.tsx backend/.env backend/src/main/java/com/portfolio/backend/config/WebConfig.java backend/src/main/resources/application.properties components/AuthPage.tsx components/PortfolioView.tsx services/api.ts vite.config.ts vercel.json; git commit -m "chore: production deploy config for vercel and backend"; git push origin HEAD:main --force
+cd /home/rishal/Project; git status --short; git show --name-only --oneline -1
+cd /home/rishal/Project; git ls-remote origin refs/heads/main
+cd /home/rishal/Project; git branch --show-current; git branch -a; git symbolic-ref --short refs/remotes/origin/HEAD
+cd /home/rishal/Project; git checkout -B main origin/main
+cd /home/rishal/Project; git remote set-head origin main; git symbolic-ref --short refs/remotes/origin/HEAD
+cd /home/rishal/Project; git branch --show-current; git status --short
+cd /home/rishal/Project; git branch --show-current; git status --short; ls vercel.json
+cd /home/rishal/Project; git rev-parse --short HEAD; git ls-remote origin refs/heads/main
+cd /home/rishal/Project; curl -sS -o /tmp/vercel_home.html -w "%{http_code}\n" https://autofolioai.vercel.app/; head -n 5 /tmp/vercel_home.html
+cd /home/rishal/Project; curl -sS -o /tmp/vercel_api_health.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_api_health.txt
+cd /home/rishal/Project; curl -sS -o /tmp/backend_health.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/backend_health.txt
+cd proj
+cls
+cd /home/rishal/Project; echo "--- root ---"; curl -sS -i http://20.244.45.142/ | head -n 20; echo "--- 8080 health ---"; curl -sS -i http://20.244.45.142:8080/api/resume/health | head -n 20
+cd /home/rishal/Project; echo ROOT_STATUS; curl -sS -o /tmp/root_resp.txt -w "%{http_code}\n" http://20.244.45.142/; head -n 5 /tmp/root_resp.txt; echo API_STATUS; curl -sS -o /tmp/api_resp.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; head -n 20 /tmp/api_resp.txt
+cd /home/rishal/Project; echo VERCEL_API_STATUS; curl -sS -o /tmp/vercel_health_resp.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_health_resp.txt
+ssh azure-server 'hostname; whoami; sudo nginx -v; sudo systemctl is-active nginx; sudo ls -la /etc/nginx/sites-available; sudo ls -la /etc/nginx/sites-enabled'
+ssh azure-server 'sudo cp /etc/nginx/sites-available/myapp /etc/nginx/sites-available/myapp.bak.$(date +%Y%m%d%H%M%S); cat <<"EOF" | sudo tee /etc/nginx/sites-available/myapp >/dev/null<\n>server {<\n>    listen 80;<\n>    server_name _;<\n><\n>    client_max_body_size 25m;<\n><\n>    proxy_http_version 1.1;<\n>    proxy_set_header Host $host;<\n>    proxy_set_header X-Real-IP $remote_addr;<\n>    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;<\n>    proxy_set_header X-Forwarded-Proto $scheme;<\n><\n>    proxy_connect_timeout 30s;<\n>    proxy_send_timeout 300s;<\n>    proxy_read_timeout 300s;<\n>    send_timeout 300s;<\n><\n>    proxy_buffering off;<\n>    proxy_request_buffering on;<\n><\n>    location /api/ {<\n>        proxy_pass http://127.0.0.1:8080;<\n>    }<\n><\n>    location = /health {<\n>        proxy_pass http://127.0.0.1:8080/api/resume/health;<\n>    }<\n><\n>    location = / {<\n>        return 200 "AutoFolio backend is running\n";<\n>        add_header Content-Type text/plain;<\n>    }<\n>}<\n>EOF<\n>sudo nginx -t; sudo systemctl reload nginx; sudo systemctl is-active nginx'
+ssh azure-server 'sudo sed -i "s/server_name _;/server_name 20.244.45.142;/" /etc/nginx/sites-available/myapp; sudo nginx -t; sudo systemctl reload nginx; sudo nginx -T 2>/dev/null | grep -n "server_name" | head -n 20'
+curl -sS -o /tmp/ng_root.txt -w "%{http_code}\n" http://20.244.45.142/; head -n 5 /tmp/ng_root.txt; curl -sS -o /tmp/ng_health.txt -w "%{http_code}\n" http://20.244.45.142/health; cat /tmp/ng_health.txt
+curl -sS -o /tmp/ng_api_health.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/ng_api_health.txt; curl -sS -o /tmp/vercel_api_health.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_api_health.txt
+ssh azure-server 'sudo ss -ltnp | grep -E ":8080|:80"; echo ---; sudo systemctl list-units --type=service | grep -Ei "portfolio|spring|java|backend|myapp"; echo ---; ps -ef | grep -Ei "portfolio-backend|java" | grep -v grep'
+ssh azure-server 'sudo systemctl status myapp --no-pager -l | sed -n "1,120p"; echo ---LOGS---; sudo journalctl -u myapp -n 120 --no-pager'
+ssh azure-server 'sudo cat /etc/systemd/system/myapp.service; echo ---; ls -la /home/rishal; ls -la /home/rishal/Project/backend/target | head -n 20'
+ssh azure-server 'sudo systemctl cat myapp; echo ---; sudo systemctl show myapp -p FragmentPath -p WorkingDirectory -p ExecStart; echo ---; find /home/rishal -maxdepth 4 -type f -name "portfolio-backend-1.0.0.jar" 2>/dev/null'
+ssh azure-server 'ls -la /home/rishal/backend; ls -la /home/rishal/backend/target | head -n 30; ls -la /home/rishal/backend/.env'
+ssh azure-server 'ls -la /home/rishal/Mini-Project/backend; ls -la /home/rishal/Mini-Project/backend/.env; ls -la /home/rishal/Mini-Project/backend/target | head -n 30'
+ssh azure-server 'ls -la /home/rishal/Mini-Project | head -n 80; ls -la /home/rishal/Mini-Project/.env'
+ssh azure-server 'cat <<"EOF" | sudo tee /etc/systemd/system/myapp.service >/dev/null<\n>[Unit]<\n>Description=Spring Boot Backend<\n>After=network.target<\n><\n>[Service]<\n>Type=simple<\n>User=rishal<\n>WorkingDirectory=/home/rishal/backend<\n>ExecStart=/usr/bin/java -jar /home/rishal/backend/target/portfolio-backend-1.0.0.jar<\n>Restart=always<\n>RestartSec=5<\n>Environment=CORS_ALLOWED_ORIGINS=https://autofolioai.vercel.app,http://localhost:3210,http://localhost:5173,http://localhost:5174<\n><\n>[Install]<\n>WantedBy=multi-user.target<\n>EOF<\n>sudo systemctl daemon-reload<\n>sudo systemctl enable myapp<\n>sudo systemctl restart myapp<\n>sleep 4<\n>sudo systemctl is-active myapp<\n>sudo ss -ltnp | grep :8080'
+ssh azure-server 'sudo systemctl status myapp --no-pager -l | sed -n "1,120p"; echo ---; sudo journalctl -u myapp -n 120 --no-pager | tail -n 80'
+ssh azure-server 'sudo systemctl list-units --type=service | grep -Ei "postgres|postgresql"; sudo systemctl is-active postgresql; sudo systemctl start postgresql; sudo systemctl is-active postgresql; sudo -u postgres psql -tAc "SELECT 1"'
+ssh azure-server 'which docker >/dev/null 2>&1; echo DOCKER:$status; docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}" 2>/dev/null; echo ---; id; getent passwd | grep -Ei "postgres|mysql"; echo ---; sudo ss -ltnp | grep 5432 || true'
+ssh azure-server 'command -v psql || true; sudo systemctl list-unit-files | grep -Ei "postgres|pgsql" || true; apt-cache policy postgresql | sed -n "1,20p"'
+ssh azure-server 'sudo apt-get update -y; sudo DEBIAN_FRONTEND=noninteractive apt-get install -y postgresql; sudo systemctl enable postgresql; sudo systemctl start postgresql; sudo systemctl is-active postgresql'
+ssh azure-server 'sudo -u postgres psql -tAc "DO $$ BEGIN IF NOT EXISTS (SELECT FROM pg_roles WHERE rolname = ''postgres'') THEN CREATE ROLE postgres LOGIN SUPERUSER; END IF; END $$;"; sudo -u postgres psql -tAc "ALTER USER postgres WITH PASSWORD ''postgres'';"; sudo -u postgres psql -tAc "SELECT 1 FROM pg_database WHERE datname=''portfolio_db''" | grep -q 1 || sudo -u postgres createdb portfolio_db; sudo -u postgres psql -d portfolio_db -tAc "SELECT current_database();"'
+ssh azure-server "sudo -u postgres psql -c \"ALTER USER postgres WITH PASSWORD 'postgres';\"; sudo -u postgres psql -tAc \"SELECT datname FROM pg_database WHERE datname='portfolio_db';\""
+ssh azure-server 'sudo systemctl restart myapp; sleep 5; sudo systemctl is-active myapp; sudo ss -ltnp | grep :8080 || true; sudo journalctl -u myapp -n 40 --no-pager | tail -n 20'
+curl -sS -o /tmp/api_health.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/api_health.txt; curl -sS -o /tmp/vercel_api_health.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_api_health.txt
+ssh azure-server 'sleep 12; sudo systemctl is-active myapp; sudo ss -ltnp | grep :8080 || true; sudo journalctl -u myapp -n 80 --no-pager | tail -n 30'; echo ---; curl -sS -o /tmp/api_health2.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/api_health2.txt; echo ---; curl -sS -o /tmp/vercel_api_health2.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_api_health2.txt
+ssh azure-server 'sleep 12; sudo systemctl is-active myapp; sudo ss -ltnp | grep :8080 || true; sudo journalctl -u myapp -n 80 --no-pager | tail -n 30'; print '---'; curl -sS -o /tmp/api_health2.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/api_health2.txt; print '---'; curl -sS -o /tmp/vercel_api_health2.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vercel_api_health2.txt
+curl -sS -o /tmp/live_health_vercel.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/live_health_vercel.txt
+curl -sS -o /tmp/live_health_backend.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/live_health_backend.txt
+curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/register' -H 'Content-Type: application/json' -d '{"name":"Prod Test User","email":"copilot_test_20260327_1408@example.com","password":"Test@12345"}' -o /tmp/prod_register.json -w "%{http_code}\n"; cat /tmp/prod_register.json
+curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/login' -H 'Content-Type: application/json' -d '{"email":"copilot_test_20260327_1408@example.com","password":"Test@12345"}' -o /tmp/prod_login.json -w "%{http_code}\n"; cat /tmp/prod_login.json
+curl -sS -X POST 'https://autofolioai.vercel.app/api/resume/clear-and-reanalyze' -F 'text=John Doe\nEmail: john@example.com\nSkills: Java, React\nExperience: Built web apps' -F 'userEmail=copilot_test_20260327_1408@example.com' -o /tmp/prod_reanalyze.json -w "%{http_code}\n"; head -c 800 /tmp/prod_reanalyze.json
+curl -sS -X POST 'https://autofolioai.vercel.app/api/resume/clear-and-reanalyze' -F 'text=Prod Test User\nEmail: copilot_test_20260327_1408@example.com\nPhone: 1234567890\nSkills: Java, React, SQL\nExperience: Built full stack apps\nEducation: BTech CSE' -F 'userEmail=copilot_test_20260327_1408@example.com' -o /tmp/prod_reanalyze_match.json -w "%{http_code}\n"; head -c 1200 /tmp/prod_reanalyze_match.json
+print 'candidate-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag User","email":"diag_candidate_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_candidate_register.json -w "%{http_code}\n"; head -c 500 /tmp/diag_candidate_register.json; print ''; print 'candidate-login'; curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/login' -H 'Content-Type: application/json' -d '{"email":"diag_candidate_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_candidate_login.json -w "%{http_code}\n"; head -c 500 /tmp/diag_candidate_login.json
+print 'employer-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/employer/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag Employer","email":"diag_employer_20260327@example.com","password":"Test@12345","companyName":"Diag Co"}' -o /tmp/diag_employer_register.json -w "%{http_code}\n"; head -c 500 /tmp/diag_employer_register.json; print ''; print 'employer-login'; curl -sS -X POST 'https://autofolioai.vercel.app/api/employer/auth/login' -H 'Content-Type: application/json' -d '{"email":"diag_employer_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_employer_login.json -w "%{http_code}\n"; head -c 500 /tmp/diag_employer_login.json
+print 'admin-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/admin/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag Admin","email":"diag_admin_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_admin_register.json -w "%{http_code}\n"; head -c 500 /tmp/diag_admin_register.json; print ''; print 'admin-login'; curl -sS -X POST 'https://autofolioai.vercel.app/api/admin/auth/login' -H 'Content-Type: application/json' -d '{"email":"diag_admin_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_admin_login.json -w "%{http_code}\n"; head -c 500 /tmp/diag_admin_login.json
+print 'candidate-user-fetch'; curl -sS 'https://autofolioai.vercel.app/api/auth/user?email=diag_candidate_20260327%40example.com' -o /tmp/diag_user_fetch.json -w "%{http_code}\n"; cat /tmp/diag_user_fetch.json; print ''; print 'employer-fetch'; curl -sS 'https://autofolioai.vercel.app/api/employer/auth/employer?email=diag_employer_20260327%40example.com' -o /tmp/diag_employer_fetch.json -w "%{http_code}\n"; cat /tmp/diag_employer_fetch.json; print ''; print 'admin-fetch'; curl -sS 'https://autofolioai.vercel.app/api/admin/auth/administrator?email=diag_admin_20260327%40example.com' -o /tmp/diag_admin_fetch.json -w "%{http_code}\n"; cat /tmp/diag_admin_fetch.json
+print 'candidate-duplicate-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag User","email":"diag_candidate_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_dup_cand.json -w "%{http_code}\n"; cat /tmp/diag_dup_cand.json; print ''; print 'employer-duplicate-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/employer/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag Employer","email":"diag_employer_20260327@example.com","password":"Test@12345","companyName":"Diag Co"}' -o /tmp/diag_dup_emp.json -w "%{http_code}\n"; cat /tmp/diag_dup_emp.json
+print 'candidate-reset'; curl -sS -X POST 'https://autofolioai.vercel.app/api/auth/reset-password' -H 'Content-Type: application/json' -d '{"email":"diag_candidate_20260327@example.com","password":"Test@12345!"}' -o /tmp/diag_reset_cand.json -w "%{http_code}\n"; cat /tmp/diag_reset_cand.json; print ''; print 'employer-reset'; curl -sS -X POST 'https://autofolioai.vercel.app/api/employer/auth/reset-password' -H 'Content-Type: application/json' -d '{"email":"diag_employer_20260327@example.com","password":"Test@12345!"}' -o /tmp/diag_reset_emp.json -w "%{http_code}\n"; cat /tmp/diag_reset_emp.json; print ''; print 'admin-reset'; curl -sS -X POST 'https://autofolioai.vercel.app/api/admin/auth/reset-password' -H 'Content-Type: application/json' -d '{"email":"diag_admin_20260327@example.com","password":"Test@12345!"}' -o /tmp/diag_reset_admin.json -w "%{http_code}\n"; cat /tmp/diag_reset_admin.json
+ssh azure-server 'sudo journalctl -u myapp -n 200 --no-pager | grep -Ei "error|exception|failed|500" | tail -n 80'
+print 'admin-duplicate-register'; curl -sS -X POST 'https://autofolioai.vercel.app/api/admin/auth/register' -H 'Content-Type: application/json' -d '{"name":"Diag Admin","email":"diag_admin_20260327@example.com","password":"Test@12345"}' -o /tmp/diag_dup_admin.json -w "%{http_code}\n"; cat /tmp/diag_dup_admin.json
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project; git add components/AuthPage.tsx; git commit -m "fix(auth): surface backend 500 message in UI"; git push origin main
+ssh azure-server 'date -u; sudo journalctl -u myapp -n 260 --no-pager'
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project; git add services/api.ts App.tsx components/AuthPage.tsx; git commit -m "fix(api): normalize VITE_API_URL to avoid /api/api paths"; git push origin main
+print 'vercel-health'; curl -sS -o /tmp/vh.txt -w "%{http_code}\n" https://autofolioai.vercel.app/api/resume/health; cat /tmp/vh.txt; print ''; print 'backend-health'; curl -sS -o /tmp/bh.txt -w "%{http_code}\n" http://20.244.45.142/api/resume/health; cat /tmp/bh.txt
+curl -sS -X POST 'https://autofolioai.vercel.app/api/resume/clear-and-reanalyze' -F 'text=Prod Test User\nEmail: diag_candidate_20260327@example.com\nSkills: Java, React\nExperience: Built web apps' -F 'userEmail=diag_candidate_20260327@example.com' -o /tmp/vercel_reanalyze_now.json -w "%{http_code}\n"; head -c 1200 /tmp/vercel_reanalyze_now.json
+curl -sS -X POST 'http://20.244.45.142/api/resume/clear-and-reanalyze' -F 'text=Prod Test User\nEmail: diag_candidate_20260327@example.com\nSkills: Java, React\nExperience: Built web apps' -F 'userEmail=diag_candidate_20260327@example.com' -o /tmp/backend_reanalyze_now.json -w "%{http_code}\n"; head -c 1200 /tmp/backend_reanalyze_now.json
+curl -sS "http://20.244.45.142/api/resume/health"
+curl -sS -X POST "http://20.244.45.142/api/resume/clear-and-reanalyze" \
+curl -sS -X POST "https://autofolioai.vercel.app/api/resume/clear-and-reanalyze" \
+cd /home/rishal/Project/backend && mvn clean package -q -DskipTests
+cd /home/rishal/Project/backend; mvn clean package -q -DskipTests
+ls -la /home/rishal/Project/backend/target/*.jar 2>/dev/null | head -5
+ls /home/rishal/Project/backend/target/*jar 2>&1 | head
+ls /home/rishal/Project/backend/target | grep jar
+cd proj
+ls
+cd backend/
+cd ..
+cd 
+cd ProjectOffline/
+cls
+cd backend/
+cd off
+npm run dev
+mvn spring-boot:run
+cat .env
+nvim .env
+cls
+cd backend/
+npm run dev
+mvn spring-boot:run
+cls
+cls
+cd ..
+git pull
+git status
+nvim .gitignore
+git add .gitignore
+git status
+nvim .
+git add .gitignore
+git restore .
+git pull
+git status
+git restore .
+git status
+git diff
+nvim .
+git add .gitignore
+git commit -m "Update"
+git pull
+git status
+git switch main
+git pull
+nvim .
+cls
+mv .env.example .env
+cls
+nvim .
+docker ps
+cls
+npm run dev
+nvim .
+npm run dev
+nvim .
+mvn spring-boot:run
+cla
+cls
+npm run dev
+nvim .
+curl http:localhost:8080/health
+curl http:localhost:808080/health
+curl http://localhost:8080/health
+curl http://localhost:8080/resume/api/health
+mvn spring-boot:run
+code .
+cd off
+code .
+cd /home/rishal/ProjectOffline/backend && docker compose up -d
+cd /home/rishal/ProjectOffline/backend; docker compose up -d
+curl -sS http://localhost:8080/api/resume/health
+curl -I http://localhost:3500
+lsof :8080
+lsof -i :8080
+cd off
+rm -rf .git/
+cls
+git status
+cls
+mvn spring-boot:run
+git init 
+git remote add origin   https://github.com/rishalsha/Mini-Project.git
+git fetch
+mvn spring-boot:run
+lsof -i :8080 | head -20
+cd proj
+cd off
+code .
+cd ..
+git pull
+git pull origin main
+rm -rf  ProjectOffline/
+git clone https://github.com/rishalsha/Mini-Project.git ProjectOffline
+cd ProjectOffline/
+cls
+cat .env.example
+nvim 
+nvim .
+mv .env.example .env
+cd backend/
+cls
+nvim .
+npm i
+npm run dev
+mvn spring-boot:run
+code .
+nvim .
+git status
+git restor services/api.ts
+git restore services/api.ts
+cd backend; docker compose up -d postgres
+curl -sS -i http://localhost:8080/api/resume/health
+curl -sS -I http://localhost:5173
+curl -sS -i https://autofolioai.duckdns.org/api/resume/health
+curl -sS -i http://localhost:8080/api/resume/health
+getent hosts autofolioai.duckdns.org
+lsof :8080
+lsof -i :8080
+pkill 1042180
+lsof -i :8080
+pkill -9 1042180
+lsof -i :8080
+curl -sS -i http://localhost:8080/api/resume/health
+curl -sS -I http://localhost:5173
+lsof -nP -iTCP:5173 -sTCP:LISTEN
+lsof -i :8080
+cls
+docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
+curl -sS -i http://localhost:8080/api/resume/health
+curl -sS -I http://localhost:5173
+lsof -nP -iTCP:8080 -sTCP:LISTEN; lsof -nP -iTCP:5173 -sTCP:LISTEN
+ss -ltnp | rg ':8080|:5173' || true
+ss -ltnp | rg ':8080|:5173'
+curl -sS -i http://localhost:8080/api/resume/health
+curl -sS -I http://localhost:5173
+cd off
+cd backend/
+cd abd
+git pull
+ls
+cat .env
+code .
+cd backend/
+npm i
+cd frontend/
+npm i
+cd abd
+code .
+cd abd
+cd backend/
+code .
+cd backend/
+cd frontend/
+git status
+git restore .
+cls
+wc -l frontend/src/App.tsx frontend/index.html frontend/tsconfig.json frontend/metadata.json frontend/README.md backend/vercel.json
+cd pro
+code .
+git status
+git add .
+git commit -m "Offline Stable"
+cls
+docker ps
+npm i
+npm run dev
+cd /home/rishal/Project/backend && docker-compose up -d
+cd /home/rishal/Project/backend; docker-compose up -d
+mvn spring-boot:run
+cd /home/rishal/Project; npm install
+cd /home/rishal/Project/backend; mvn clean spring-boot:run
+cls
+npm run dev
+fuser -k 3501/tcp
+npm run dev
+fuser -k 3500/tcp
+cd /home/rishal/Project; npm run dev
+mvn spring-boot:run
+npm run dev
+cd /home/rishal/Project/backend; mvn clean compile -q
+cd /home/rishal/Project/backend; source .env; mvn exec:java -Dexec.mainClass="com.portfolio.backend.util.GeminiHealthCheck" -q
+cd /home/rishal/Project/backend; GEMINI_API_KEY=$(grep '^GEMINI_API_KEY=' .env | cut -d '=' -f2); mvn exec:java -Dexec.mainClass="com.portfolio.backend.util.GeminiHealthCheck" -DskipTests -q 2>&1
+cd /home/rishal/Project/backend; export GEMINI_API_KEY=$"(grep '^GEMINI_API_KEY=' .env | cut -d '=' -f2)"; mvn exec:java -Dexec.mainClass="com.portfolio.backend.util.GeminiHealthCheck" -DskipTests -q
+cd /home/rishal/Project/backend; cat .env | grep GEMINI_API_KEY
+cd /home/rishal/Project/backend; mvn exec:java -Dexec.mainClass="com.portfolio.backend.util.GeminiHealthCheck" -Dexec.args="AIzaSyCScdplpWvTXeclDgZnF7aYrnoftnN0bzY" -q
+chmod +x /home/rishal/Project/backend/health-check.sh
+./health-check.sh
+fuser -k 3500/tcp
+fuser -k 8080/tcp
+cd hypr
+nvim bindings.conf
+cd ..
+git status
+git init
+cat .gitignore
+nvim .gitignore
+cat .gitignore
+cls
+nvim .
+ls
+cd ..
+cls
+claude
+c
+opencode 
+cls
+mvn spring-boot:run
+npm run dev
+cd /home/rishal/Project; git status --short
+cd /home/rishal/Project; git ls-files .env backend/.env
+cd /home/rishal/Project; git rm --cached .env backend/.env; git status --short
+cd /home/rishal/Project; git add -A; git commit -m "WIP snapshot: screening flow fixes, auth update, env ignore"; git rev-parse --short HEAD
+git add .gitignore
+git status
+cd /home/rishal/Project; npm install firebase
+cd /home/rishal/Project; git status --short
+cd /home/rishal/Project; git status 
+git restore .
+cd /home/rishal/Project; git status --short; git log --oneline -n 5; git reflog -n 20
+cd /home/rishal/Project; git fsck --lost-found --no-reflogs | head -n 80
+cls
+cls
+git status
+git restore .
+git log
+cls
+git status
+cd backend/
+cls
+cd proj
+mvn spring-boot:run
+docker ps
+cd proje
+docker compose up -d
+ls
+cat .env
+cd backend/
+cat .env
+docker ps
+cls
+docker ps
+cls
+cd proj
+git log
+git reflog
+git checkout -b dev
+git add .
+git commit -m "Devoloping new features"
+git push origin dev
+mvn spring-boot:run
+npm run dev
+code .
+cls
+cls
+ls
+./health-check.sh
+cls
+./health-check.sh
+cls
+./health-check.sh
+cls
+cd project
+code .
+cd /home/rishal/Project/backend; find . -maxdepth 4 -type d | sort
+cd /home/rishal/Project/backend; find . -maxdepth 4 -type f | sort
+cd /home/rishal/Project/backend; rg --files | sort
+cd /home/rishal/Project/backend; ls
+cd /home/rishal/Project/backend; rg --files
+cd /home/rishal/Project/backend; ls target
+cd /home/rishal/Project; git status --short backend
+cd /home/rishal/Project; rg --files -g '.gitignore'
+cd /home/rishal/Project; cat .gitignore
+cd /home/rishal/Project; rg -n "limitation|limitations|known issue|todo|future|constraint" README.md SRS.md backend/README.md
+cd /home/rishal/Project; rg -n "TODO|FIXME|HACK|XXX" backend/src/main/java
+cd pro
+code .
+find /home/rishal/Project/backend/src/main/java -name "*.java" | sort
+ls -r /home/rishal/Project/backend/src/main/java | grep ".java" | sort
+glob /home/rishal/Project/backend/src/main/java/**/*.java | sort
+cls
+cls
+cd backend/
+npm run dev
+mvn spring-boot:run
+cls
+c
+.local/share/applications
+nvim gmail.desktop
+cls
+gemini
+code .
+pwd; ls -la ~/.config | head -n 80
+xdg-mime query default x-scheme-handler/mailto; xdg-settings get default-url-scheme-handler mailto
+if [ -f ~/.config/mimeapps.list ]; then sed -n '1,220p' ~/.config/mimeapps.list; else echo 'no ~/.config/mimeapps.list'; fi
+sed -n '1,240p' ~/.config/mimeapps.list
+find ~/.local/share/applications /usr/local/share/applications /usr/share/applications -maxdepth 1 -name 'gmail.desktop' 2>/dev/null
+grep -Rin '^Exec=.*gmail\|^Name=.*gmail\|^Type=.*' ~/.local/share/applications/gmail.desktop /usr/share/applications/gmail.desktop 2>/dev/null
+sed -n '1,220p' ~/.local/share/applications/gmail.desktop
+xdg-open 'mailto:test@example.com?subject=Test%20Subject&body=Hello'
+update-desktop-database ~/.local/share/applications
+desktop-file-validate ~/.local/share/applications/gmail.desktop
+xdg-mime query default x-scheme-handler/mailto; xdg-settings get default-url-scheme-handler mailto
+xdg-open 'mailto:test@example.com?subject=Mailto%20Check&body=Hello%20from%20xdg-open'
+rg -n "https//|https:/|https://" ~/.local/share/applications/gmail.desktop ~/.config/mimeapps.list
+mkdir -p ~/.local/bin; cat > ~/.local/bin/gmail-mailto-handler <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+raw_mailto="${1:-}"
+if [[ -z "$raw_mailto" ]]; then
+mkdir -p ~/.local/bin; cat > ~/.local/bin/gmail-mailto-handler <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+raw_mailto="${1:-}"
+if [[ -z "$raw_mailto" ]]; then
+update-desktop-database ~/.local/share/applications; desktop-file-validate ~/.local/share/applications/gmail.desktop; xdg-mime query default x-scheme-handler/mailto
+xdg-open 'mailto:test@example.com?subject=Colon%20Check&body=https%3A%2F%2Fexample.com'
+command -v google-chrome-stable; command -v google-chrome; command -v chromium; command -v chromium-browser; ls -l ~/.local/bin/gmail-mailto-handler
+which google-chrome-stable; which google-chrome; which chromium; which chromium-browser; ls -l ~/.local/bin/gmail-mailto-handler
+chmod +x ~/.local/bin/gmail-mailto-handler; ls -l ~/.local/bin/gmail-mailto-handler
+~/.local/bin/gmail-mailto-handler 'mailto:test@example.com?subject=Colon%20Check&body=https%3A%2F%2Fexample.com'
+update-desktop-database ~/.local/share/applications; desktop-file-validate ~/.local/share/applications/gmail.desktop
+cd project
+rm -rf  ProjectOffline/
+cd ..
+cls
+ls 
+rm -rf  ProjectOffline
+cls
+l
+ls P
+ls P*
+cp -rf Project ProjectOffline
+cd Pro
+cls
+code . 
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project/backend; ./mvnw -DskipTests compile
+cd /home/rishal/Project/backend; mvn -DskipTests compile
+cd /home/rishal/Project; cat > package.json <<'EOF'
+{<\n>  "name": "autofolio-&-career-ai",<\n>  "private": true,<\n>  "version": "0.0.0",<\n>  "type": "module",<\n>  "scripts": {<\n>    "dev": "vite",<\n>    "build": "vite build",<\n>    "preview": "vite preview"<\n>  },<\n>  "dependencies": {<\n>    "@google/genai": "^1.32.0",<\n>    "firebase": "^11.10.0",<\n>    "lucide-react": "^0.556.0",<\n>    "react": "^19.2.1",<\n>    "react-dom": "^19.2.1",<\n>    "recharts": "^3.5.1"<\n>  },<\n>  "devDependencies": {<\n>    "@types/node": "^22.14.0",<\n>    "@vitejs/plugin-react": "^5.0.0",<\n>    "typescript": "~5.8.2",<\n>    "vite": "^6.2.0"<\n>  }<\n>}
+EOF
+cd /home/rishal/Project; [<\n>  '{'<\n>  '  "name": "autofolio-&-career-ai",'<\n>  '  "private": true,'<\n>  '  "version": "0.0.0",'<\n>  '  "type": "module",'<\n>  '  "scripts": {'<\n>  '    "dev": "vite",'<\n>  '    "build": "vite build",'<\n>  '    "preview": "vite preview"'<\n>  '  },'<\n>  '  "dependencies": {'<\n>  '    "@google/genai": "^1.32.0",'<\n>  '    "firebase": "^11.10.0",'<\n>  '    "lucide-react": "^0.556.0",'<\n>  '    "react": "^19.2.1",'<\n>  '    "react-dom": "^19.2.1",'<\n>  '    "recharts": "^3.5.1"'<\n>  '  },'<\n>  '  "devDependencies": {'<\n>  '    "@types/node": "^22.14.0",'<\n>  '    "@vitejs/plugin-react": "^5.0.0",'<\n>  '    "typescript": "~5.8.2",'<\n>  '    "vite": "^6.2.0"'<\n>  '  }'<\n>  '}'<\n>] | str join (char nl) | save -f package.json
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project/backend; PGPASSWORD=postgres psql -h localhost -U postgres -d portfolio_db -c "DO $$ DECLARE r RECORD; BEGIN FOR r IN (SELECT tablename FROM pg_tables WHERE schemaname = 'public') LOOP EXECUTE format('TRUNCATE TABLE %I.%I RESTART IDENTITY CASCADE', 'public', r.tablename); END LOOP; END $$;"
+cd /home/rishal/Project/backend; PGPASSWORD=postgres psql -h localhost -U postgres -d portfolio_db -c "SELECT tablename, (SELECT count(*) FROM pg_catalog.pg_class c JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace WHERE false) FROM pg_tables WHERE schemaname='public';"
+cd /home/rishal/Project/backend; docker compose up -d postgres; docker compose exec -T postgres psql -U postgres -d portfolio_db -c "DO $$ DECLARE r RECORD; BEGIN FOR r IN (SELECT tablename FROM pg_tables WHERE schemaname = 'public') LOOP EXECUTE format('TRUNCATE TABLE %I.%I RESTART IDENTITY CASCADE', 'public', r.tablename); END LOOP; END $$;"; docker compose exec -T postgres psql -U postgres -d portfolio_db -c "SELECT relname AS table_name, n_live_tup::bigint AS estimated_rows FROM pg_stat_user_tables ORDER BY relname;"
+cls
+cd proj
+cls
+cd backend/
+cls
+cd pro
+cls
+cd /home/rishal/Project; npm run build
+mvn spring-boot:run
+npm run dev
+cls
+npm run dev
+cd /home/rishal/Project; npm run build
+cls
+npm run dev
+mvn spring-boot:run
+cd /home/rishal/Project; npm run build
+cd /home/rishal/Project/backend; mvn -DskipTests compile
+mvn spring-boot:run
+npm run dev
+cls
+cls
+git branch
+git add .
+git commit -m "Introducing firebase authentication"
+git push origin dev
+git status
+git add .
+git commit -m "Introducing firebase authentication"
+git add .
+git commit -m "Introducing firebase authentication"
+git restore .
+git status
+git pull
+git rebase --quit
+git branch
+git branch -v
+git branch -r
+git pull origin dev
+git pull origin dev -f
+git stash
+git pull origin dev -f
+cls
+git status
+git add .
+git status
+cd ..
+git status
+git add .
+git pull origin dev -f
+git commit -m "Introducing firebase authentication"
+git pull origin dev -f
+git fetch
+git fetch origin dev
+git pull origin dev -f
+git restore .
+cls
+git pull origin dev 
+git status
+git add .
+git status
+git pull
+git rebase --quit
+git status
+git pull
+git add .
+git commit -m "Introducing firebase authentication"
+git pull
+git pull origin dev 
+npm i
+git add .
+git commit -m "Introducing firebase authentication"
+git pull origin dev 
+git pull origin dev -f
+rm -rf Project/
+git clone -b dev https://github.com/rishalsha/Mini-Project.git Project
+cls
+cd project ; code .
+exit
+npm i
+cls
+cd backend/
+./backend/seed-admin.sh
+fastfetch
+sudo pacman -Syu
+arduino
+a
+/usr/bin/
+ls
+ls *ard*
+cd 0
+cd ..
+cd /usr/bin/arduino-cli
+cd /usr/bin/
+ls
+./arduino-cli
+opencode
+cls
+nvim .bashrc
+code .
+command -v arduino-cli; arduino-cli version
+which arduino-cli; which arduino; which arduino-ide
+arduino-cli
+config nu
+ar help
+config nu
+which yay; which pacman; which paru
+ar
+ard
+ar
+config nu
+ar help
+arduino-cli
+ar
+cls
+ard
+config nu
+sudo arduino-cli monitor -p /dev/ttyUSB0 --config baudrate=115200 --fqbn<\n>     esp32:esp32:esp32
+gemini
+cls
+cd ab
+cl
+cls
+git status
+git fetch origin main
+git reset -- hard origin/main
+git clean -fd
+cls
+git status
+git fetch origin
+git reset -- hard origin/main
+git clean -fd
+cls
+git status
+cls
+clear
+ls
+cd backend/
+npm i
+..
+cd frontend/
+npm i
+docker ps
+clss
+cls
+ls
+ls
+..
+ls
+cls
+cd frontend/
+cls
+npm run dev
+npm run  dev
+cls
+cls
+git status
+ls
+cd ..
+ls
+rm -rf frontend/
+rm -rf backend/
+cls
+git status
+git add .
+git commit -m "Re"
+cls
+git status
+git branch
+git pull
+git  status
+cls
+ls
+code .
+pwd; git status -sb; git branch --show-current; git remote -v
+cd /home/rishal/Pulls/AbdasProject; git fetch origin; git reset --hard; git checkout -B main origin/main; git reset --hard origin/main; git clean -fd; git status -sb; git branch --show-current
+cls
+git status
+npm i
+cd backend/
+npm i
+cd bb
+cd backend/
+npm  i
+cla
+cls
+cls
+npm run dev
+fuser -k 5000/tcp
+npm start
+cls
+cls
+cd ..
+cd frontend/
+npm run dev
+npm i
+npm run dev
+npm start
+fastfetch
+cd config
+ls
+git status
+cd hypr
+git status
+git status .
+git  status 
+c
+cls
+fastfetch
+lcode 
+lcode
+lcode 
+cls
+heawlkhfalskdjfhasdfjjhasdf;ljasldkhfaslkjfiopl-[]
+[pu87t6u45yt2r vch]'/'lkjih
+cls
+efhlasuhfkalskdjfalskdjfhalskdjfhalskdjfhlksadfdlkjhlkjasfhlkjjh;lkj;lkjasd;flkjasd;lkfkjas;ldkkfjas;lkdfjasd;ljf
+cls
+lcode
+cls
+which lcode
+go -v
+cls
+cd pulls
+ls
+cd lcode/
+ls
+cat .env.example
+lcode
+go build -o lcode main.go
+cls
+cd
+ls
+cls
+sudo mv Downloads/lcode /usr/bin/
+cls
+lcode
+cls
+cd /usr/bin/
+ls
+cat lcode
+cls
+clss
+cls
+cd /usr/bin/
+ls lc*
+lcode
+./lcode
+cls
+ls
+cls
+lcode --help
+cla
+cls
+lcode
+cls
+lcode
+config nu
+cls
+lcode
+c
+opencode
+./opencode
+cls
+c
+lcode
+./lcode
+cls
+which lcode
+sudo chmod +x /usr/bin/lcode
+cls
+config nu
+cls
+nu
+lcode
+cls
+lcode
+lcode auth
+cls
+lcode pick 1
+cd py
+ls
+cls
+lcode pick 36
+lcode pick 26
+cd leet
+ls
+rm -rf .
+rm -rf 168.py
+cls
+lcode pick 26
+ls
+cd lee
+nvim remove-duplicates-from-sorted-array.py
+lcode submit
+lcode submit remove-duplicates-from-sorted-array.py
+lcode auth
+ls
+cls
+cd 
+nvim .lcode
+cls
+lcode auth
+cls
+cd pi
+cd pu
+gh repo clone https://github.com/shadowmkj/lcode_rust.git
+cd lcode_rust/
+ls
+cargo build -r
+l
+./lcode_rust
+./lcode_rust auth
+cat /home/rishal/.config/lcode/credentials.json
+cd pulls
+ls
+cd lcode_rust/
+git pull
+ls
+cd /
+cd usr/bin/
+ls
+ls lcode
+cls
+rm lcode
+sudo rm lcode
+cls
+cargo install leetrs --force
+ls
+cd target/
+ls
+cd release/
+ls
+cl
+cd pulls
+rm -rf lcode/
+rm -rf lcode_rust/
+cls
+gh repo clone https://github.com/shadowmkj/leetrs.git
+cls
+cd leetrs/
+ls
+cargo install leetrs
+lcode 
+cls
+cargo install leetrs --force
+ls
+cd 
+cd .cargo/bin/
+ls
+leetrs
+mv leetrs /usr/bin/
+cls
+leetrs
+cd /usr/bin/
+ls leet*
+ls
+cd car
+cd .cargo/bin/
+cls
+cd .cargo
+cd
+cd .cargo/bin/
+ls
+$env.PATH
+config nu
+cl
+cls
+leetrs
+cls
+cd
+leetrs
+config nu
+cla
+cls
+lcode -h
+cls
+lcode
+lcode -h
+lcode -sd
+lcode -h
+lcode --help
+leet version
+cls
+leetrs
+leetrs auth
+leet tui
+cls
+nu
+leet
+lc
+config nu
+cls
+lc
+lc tui
+lc pick 182
+lc
+lc pick 182 python
+lc
+kc status
+lc status
+cls
+lc pick 183
+lc pick 283 python
+ls
+mv move_zeroes.* Leetcode/
+cd leee
+cd leet
+cd code
+cls
+ls
+cat move_zeroes.md
+cls
+lc submit
+lc submit move_zeroes.py
+lcode pick
+lc pick 283 python
+lc submit move_zeroes.py
+c
+cd hyp
+nvim .
+cd hy
+nvim hypridle.conf
+cd hy
+cd way
+cd Dow
+ls
+mv wecode-competition-platform/ WeCode
+cls
+mv WeCode ~/
+cls
+cd
+cls
+cd WeCode/
+cl
+config nu
+cl
+cargo install leetrs --force
+ls
+cat .env.example
+code .
+pwd; ls; rg -n "language|runner|judge|compile|execute|submission|docker|alpine|cpp|python|java|rust|go" -S README.md server.ts src || true
+try { rg -n "python|java|cpp|c\+\+|c#|rust|go|javascript|typescript|language|runner|execute" -S src server.ts README.md }
+npm run lint
+docker build -t wecode-runner:alpine -f docker/runner/Dockerfile .
+docker build -t wecode-runner:alpine docker/runner
+npm install
+npm run lint
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"python","code":"print(6*7)"}'
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"c","code":"#include <stdio.h>\nint main(){printf(\"42\\n\");return 0;}"}'
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"cpp","code":"#include <iostream>\nint main(){std::cout<<42<<std::endl;return 0;}"}'
+npm run lint
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"python","code":"print(6*7)"}'
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"c","code":"#include <stdio.h>\nint main(){printf(\"42\\n\");return 0;}"}'
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"cpp","code":"#include <iostream>\nint main(){std::cout<<42<<std::endl;return 0;}"}'
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"java","code":"public class Main { public static void main(String[] args){ System.out.println(42); } }"}'
+nl -ba server.ts | sed -n '1,260p'
+nl -ba docker/runner/Dockerfile; echo '---'; nl -ba docker/runner/execute.sh
+nl -ba README.md | sed -n '1,220p'
+npm install firebase-admin
+npm run lint
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"python","code":"print(42)"}'
+npm run lint
+curl -s -X POST http://localhost:3000/api/execute -H "Content-Type: application/json" -d '{"language":"python","code":"print(1+1)"}'
+npm run dev
+npm run lint
+rg -n "signInWithPopup|GoogleAuthProvider|signInAnonymously|participant|password|users|competitions|participants" src/App.tsx src/components/Admin -S
+npm run lint
+npm run dev
+lsof -i :3000 -t | head -n 1
+lsof -i :24678 -t | head -n 1
+npm run dev
+rg -n "Failed to create competition|create competition|addDoc\(collection\(db, 'competitions'\)" src/components/Admin/CompetitionManager.tsx -S
+npm run lint
+npm run dev
+lsof -i :3000 -t | head -n 1
+lsof -i :24678 -t | head -n 1
+kill 1739; npm run dev
+for p in $(lsof -i :3000 -t; lsof -i :24678 -t | sort -u); do kill -9 "$p" 2>/dev/null; done; lsof -i :3000 -t || true; lsof -i :24678 -t || true
+try { lsof -i :3000 -t | uniq | xargs -r kill -9 }
+try { lsof -i :24678 -t | uniq | xargs -r kill -9 }
+try { lsof -i :3000 -t }; try { lsof -i :24678 -t }
+ps -fp 41598,45676
+ps | where pid in [41598 45676]
+kill 39474; npm run dev
+firebase --version
+cat firebase-blueprint.json
+nl -ba src/components/Admin/CompetitionManager.tsx | sed -n '1,180p'
+nl -ba src/App.tsx | sed -n '400,470p'
+nl -ba firestore.rules | sed -n '55,85p'
+npm run lint
+lsof -i :3000 -t | uniq | xargs -r kill -9; npm run dev
+try { lsof -i :3000 -t | uniq | lines | each { |p| kill -9 $p } }
+npm run dev
+try { lsof -i :3000 -t | uniq | lines | each { |p| kill -9 $p } }; try { lsof -i :24678 -t | uniq | lines | each { |p| kill -9 $p } }; npm run dev
+lsof -i :3000 -n -P
+lsof -i :24678 -n -P
+kill -9 41598; npm run dev
+npm run lint
+lsof -i :3000 -t | uniq
+lsof -i :3000 -t
+lsof -i :3000 -n -P
+kill -9 46528; npm run dev
+npm run lint
+lsof -i :3000 -n -P
+kill -9 49613; npm run dev
+rg -n "participant_session|loginMode|handleLogout|onAuthStateChanged|handleParticipantLogin|handleAdminLogin" src/App.tsx -S
+npm run lint
+lsof -i :3000 -n -P
+kill -9 51597; npm run dev
+rg -n "participant\.username|participant_session|pUsername|pPassword|ParticipantSession|createdBy|competitionId|participants" src/App.tsx src/components/Admin/CompetitionManager.tsx src/components/Admin/ParticipantManager.tsx -S
+rg -n "participant.username|participant_session|pUsername|pPassword|ParticipantSession|competitionId|participants" src/App.tsx src/components/Admin/CompetitionManager.tsx src/components/Admin/ParticipantManager.tsx -S
+rg -n "participant\.username|participant\?\.username|participantUsername|testuser|password123" src/App.tsx src/components/Admin/CompetitionManager.tsx -S
+rg -n -F "participant.username" src/App.tsx; rg -n -F "participant?.username" src/App.tsx; rg -n -F "participantUsername" src/App.tsx; rg -n -F "testuser" src/App.tsx src/components/Admin/CompetitionManager.tsx; rg -n -F "password123" src/App.tsx src/components/Admin/CompetitionManager.tsx
+rg -n -F "participant.username" src/App.tsx; rg -n -F "participant?.username" src/App.tsx; rg -n -F "participants'" src/App.tsx src/components/Admin/CompetitionManager.tsx src/components/Admin/AdminPanel.tsx
+npm run lint
+rg -n -F "participant.username" src/App.tsx
+lsof -i :3000 -n -P
+kill -9 55944; npm run dev
+node scripts/seed-four-competitions.mjs
+npm run lint
+rg -n "runInput|Custom Input \(stdin\)|Console Output|handleRun" src/App.tsx -n -S
+npm run lint
+rg -n "terminalHistory|terminalInput|terminalBuffer|terminalPrompt" src/App.tsx -n
+nl -ba src/App.tsx | sed -n '1,40p'
+nl -ba src/App.tsx | sed -n '286,340p'
+nl -ba src/App.tsx | sed -n '340,390p'
+npm run lint
+cd weco
+cls
+ls
+npm run dev
+cls
+cd we
+cd java
+ls
+rm -rf *
+ls
+cls
+ls
+rm -rf 
+rm -rf .*
+cls
+cd ..
+ls
+docker ps
+docker ps -a
+docker volume ls
+mkdir Login and cd login
+ls
+ls gin*
+ls
+pwd
+mkdir Login ; cd Login/
+ls
+cd ..
+ls Login/
+cd 
+ls login/
+cd Login/
+ls
+cd ..
+cd login/
+ls
+cd ..
+rm Login/
+rm login/
+ls
+mkdir Login ; cd Login/
+ls
+cl
+mkdir backend ; cd backend
+cl
+npm init -y
+npm i
+npm install express cors
+ls
+nvim server.js
+cls
+node server.js
+nvim .
+node server.js
+cls
+nvim .
+node server.js
+cls
+nvim .
+curl -X POST http://localhost:5000/login \<\n>-H "Content-Type: application/json" \<\n>-d '{"email": "rishal.p786@gmail.com", "password": "Rishalsh@786"}'
+cls
+nvim server.js
+node server.js
+cls
+cls
+cd .local/share/applications/
+ls
+cat `AI Studio.desktop`
+nautilius .
+natilius
+cls
+git init
+git add .config/
+git add .config
+git add .config.*
+git status
+cd confback/
+cdconf
+cd conf
+cls
+git status
+rm .git*
+rm .git
+rm -rf .git
+cls
+cla
+cl
+cd ..
+git init
+git add .config
+rm -rf .git
+cls
+cl
+lazygit
+cls
+cd wec
+lazygit
+lz
+lg
+cls
+config nu
+cls
+cl
+lz
+cd we
+cl
+gh
+gh repo -h
+gh repo create 
+cls
+cd we
+ls
+cd py
+nvim .
+gh repo
+gh repo clone cli
+gh repo clone WeCode
+cd WeCode
+cd ..
+gh repo clone AbdaCodes
+cd AbdaCodes/
+cll=
+cl
+npm i
+code .
+npm run dev
+cls
+npm run build
+git add .
+git commit -m "Phase 2 Multi user session management"
+npm run dev
+firebase deploy --only firestore:rules
+npx firebase-tools deploy --only firestore:rules
+npx firebase-tools login<\n>npx firebase-tools deploy --only firestore:rules
+npx firebase-tools deploy --only firestore:rules
+git status
+git add .
+gcm 
+gcm "Restricted access to only autherised people"
+lz
+cls
+ssh azure-server
+cls
+config nu
+azure
+lz
+git status
+gcm "Restricted access to only autherised people"
+git branch -r
+git branch
+ssh azure-server 'pwd; uname -a; command -v node; node -v; command -v npm; npm -v; command -v python3; command -v docker; command -v pm2; command -v nginx'
+ssh azure-server 'cd ~/AbdaCodes && pwd && ls -la && git status --short --branch && git remote -v'
+ssh azure-server 'sudo -n true >/dev/null 2>&1; echo $?; id; whoami'
+git remote -v && git branch --show-current && git status --short
+git remote -v; git branch --show-current; git status --short
+ssh azure-server 'ss -ltnp | grep -E ":80|:3000" || true; docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Ports}}"'
+cd /home/rishal/AbdaCodes; tar --exclude=node_modules --exclude=dist --exclude=.git --exclude=temp_exec -czf - . | ssh azure-server 'mkdir -p ~/AbdaCodes; tar -xzf - -C ~/AbdaCodes'
+ssh azure-server 'sudo ls -la /etc/nginx/sites-enabled; echo "---"; sudo cat /etc/nginx/sites-enabled/default 2>/dev/null || true'
+ssh azure-server 'pwd; whoami; uname -a; ls -la'
+docker build -t abdacodes:latest .
+ssh -o BatchMode=yes azure-server 'echo ok'
+docker run -d --rm -p 3001:3000 --name abdacodes-test abdacodes:latest && sleep 5 && curl -I http://localhost:3001/api/health && docker stop abdacodes-test
+docker run -d --rm -p 3001:3000 --name abdacodes-test abdacodes:latest; sleep 5; curl -I http://localhost:3001/api/health; docker stop abdacodes-test
+docker run -d --rm -p 3001:3000 --name abdacodes-test abdacodes:latest; sleep 5sec; curl -I http://localhost:3001/api/health; docker stop abdacodes-test
+azure
+cl
+azure
+cls
+azure
+cls
+ssh -o ConnectTimeout=15 azure-server 'echo CONNECTED; hostname; whoami; pwd'
+ssh azure-server '<\n>set -e<\n>printf "\n== Docker containers ==\n"; docker ps -a --format "table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Image}}" 2>/dev/null || true<\n>printf "\n== Docker images ==\n"; docker images --format "table {{.Repository}}\t{{.Tag}}\t{{.ID}}\t{{.Size}}" 2>/dev/null | head -n 20 || true<\n>printf "\n== PM2 ==\n"; pm2 ls 2>/dev/null || true<\n>printf "\n== systemd custom services ==\n"; systemctl list-unit-files --type=service | rg -i "abda|node|pm2|docker|nginx" || true<\n>printf "\n== nginx sites ==\n"; ls -la /etc/nginx/sites-enabled 2>/dev/null || true; ls -la /etc/nginx/sites-available 2>/dev/null || true<\n>printf "\n== common app dirs ==\n"; ls -la ~ | rg -i "abda|app|project|code" || true<\n>'
+ssh azure-server '<\n>printf "== services (grep) ==\n"; systemctl list-unit-files --type=service | grep -Ei "abda|myapp|node|pm2|docker|nginx" || true<\n>printf "\n== home dirs ==\n"; ls -la ~<\n>printf "\n== /var/www ==\n"; ls -la /var/www 2>/dev/null || true<\n>printf "\n== nginx myapp config ==\n"; sudo sed -n "1,220p" /etc/nginx/sites-available/myapp 2>/dev/null || true<\n>'
+ssh azure-server '<\n>set -e<\n><\n># Stop and remove legacy systemd service if present<\n>if systemctl list-unit-files | grep -q "^myapp.service"; then<\n>  sudo systemctl stop myapp.service || true<\n>  sudo systemctl disable myapp.service || true<\n>fi<\n>sudo rm -f /etc/systemd/system/myapp.service /lib/systemd/system/myapp.service<\n>sudo systemctl daemon-reload<\n><\n># Remove legacy nginx site<\n>sudo rm -f /etc/nginx/sites-enabled/myapp<\n>sudo rm -f /etc/nginx/sites-available/myapp<\n>if sudo nginx -t; then<\n>  sudo systemctl restart nginx<\n>fi<\n><\n># Clear PM2 processes if PM2 exists<\n>if command -v pm2 >/dev/null 2>&1; then<\n>  pm2 delete all || true<\n>  pm2 kill || true<\n>fi<\n><\n># Stop and remove all docker containers/images/networks (safe if empty)<\n>if command -v docker >/dev/null 2>&1; then<\n>  docker ps -aq | xargs -r docker stop || true<\n>  docker ps -aq | xargs -r docker rm -f || true<\n>  docker image prune -af || true<\n>  docker container prune -f || true<\n>  docker network prune -f || true<\n>fi<\n><\n># Remove old project directory<\n>rm -rf ~/Project<\n><\n>printf "\nCLEANUP_COMPLETE\n"<\n>'
+ssh azure-server '<\n>set -e<\n>if command -v docker >/dev/null 2>&1; then<\n>  sudo docker ps -aq | xargs -r sudo docker stop || true<\n>  sudo docker ps -aq | xargs -r sudo docker rm -f || true<\n>  sudo docker image prune -af || true<\n>  sudo docker container prune -f || true<\n>  sudo docker network prune -f || true<\n>fi<\n><\n>printf "\n== VERIFY ==\n"<\n>systemctl list-unit-files | grep -E "^myapp.service" || true<\n>ls -la /etc/nginx/sites-enabled | grep myapp || true<\n>ls -la /etc/nginx/sites-available | grep myapp || true<\n>ls -la ~ | grep Project || true<\n>sudo docker ps -a || true<\n>sudo docker images || true<\n>'
+ssh azure-server 'sudo rm -f /etc/nginx/sites-available/myapp.bak.*; ls -la /etc/nginx/sites-available'
+docker build -t abdacodes:latest .; docker run -d --rm -p 3001:3000 --name abdacodes-test abdacodes:latest; sleep 6sec; curl -sS http://localhost:3001/api/health; docker stop abdacodes-test
+docker save abdacodes:latest | ssh azure-server 'sudo docker load; sudo docker rm -f abdacodes 2>/dev/null || true; sudo docker run -d --name abdacodes --restart unless-stopped -p 3000:3000 abdacodes:latest; sudo docker ps --filter name=abdacodes --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"'
+ssh azure-server '<\n>set -e<\n>sudo tee /etc/nginx/sites-available/default >/dev/null <<"EOF"<\n>server {<\n>    listen 80 default_server;<\n>    listen [::]:80 default_server;<\n>    server_name _;<\n><\n>    client_max_body_size 25m;<\n><\n>    location / {<\n>        proxy_pass http://127.0.0.1:3000;<\n>        proxy_http_version 1.1;<\n>        proxy_set_header Host $host;<\n>        proxy_set_header X-Real-IP $remote_addr;<\n>        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;<\n>        proxy_set_header X-Forwarded-Proto $scheme;<\n>        proxy_set_header Upgrade $http_upgrade;<\n>        proxy_set_header Connection "upgrade";<\n>        proxy_read_timeout 300s;<\n>        proxy_send_timeout 300s;<\n>    }<\n>}<\n>EOF<\n><\n>sudo nginx -t<\n>sudo systemctl restart nginx<\n>curl -sS http://127.0.0.1/api/health<\n>'
+ssh azure-server '<\n>set -e<\n>sudo docker ps --filter name=abdacodes --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"<\n>sudo docker logs --tail 80 abdacodes || true<\n>curl -sS -i http://127.0.0.1:3000/api/health || true<\n>'
+ssh azure-server 'curl -sS -i http://127.0.0.1/api/health; echo; curl -sS -I http://127.0.0.1/'
+ssh azure-server '<\n>set -e<\n>printf "== enabled ==\n"; ls -la /etc/nginx/sites-enabled<\n>printf "\n== default file ==\n"; sudo sed -n "1,220p" /etc/nginx/sites-available/default<\n>printf "\n== nginx full dump (server_name/proxy_pass) ==\n"; sudo nginx -T 2>/dev/null | grep -E "server_name|listen 80|proxy_pass" -n<\n>'
+ssh azure-server '<\n>set -e<\n>printf "== conf.d ==\n"; ls -la /etc/nginx/conf.d || true<\n>sudo grep -R "proxy_pass http://localhost:8080" -n /etc/nginx || true<\n>sudo rm -f /etc/nginx/conf.d/*.conf<\n>sudo ln -sf /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default<\n>sudo nginx -t<\n>sudo systemctl restart nginx<\n>curl -sS -i http://127.0.0.1/api/health<\n>'
+ssh azure-server 'sudo nl -ba /etc/nginx/nginx.conf | sed -n "1,170p"'
+ssh azure-server '<\n>set -e<\n>sudo awk "NR < 61 || NR > 68" /etc/nginx/nginx.conf | sudo tee /etc/nginx/nginx.conf >/dev/null<\n>sudo nginx -t<\n>sudo systemctl restart nginx<\n>curl -sS -i http://127.0.0.1/api/health<\n>'
+ssh azure-server '<\n>set -e<\n>sudo tee /etc/nginx/nginx.conf >/dev/null <<"EOF"<\n>user www-data;<\n>worker_processes auto;<\n>pid /run/nginx.pid;<\n>error_log /var/log/nginx/error.log;<\n>include /etc/nginx/modules-enabled/*.conf;<\n><\n>events {<\n>    worker_connections 768;<\n>}<\n><\n>http {<\n>    sendfile on;<\n>    tcp_nopush on;<\n>    types_hash_max_size 2048;<\n><\n>    include /etc/nginx/mime.types;<\n>    default_type application/octet-stream;<\n><\n>    ssl_protocols TLSv1 TLSv1.1 TLSv1.2 TLSv1.3;<\n>    ssl_prefer_server_ciphers on;<\n><\n>    access_log /var/log/nginx/access.log;<\n><\n>    gzip on;<\n><\n>    include /etc/nginx/conf.d/*.conf;<\n>    include /etc/nginx/sites-enabled/*;<\n>}<\n>EOF<\n><\n>sudo nginx -t<\n>sudo systemctl restart nginx<\n>curl -sS -i http://127.0.0.1/api/health<\n>'
+ssh azure-server 'sudo docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"; systemctl is-active nginx; curl -sS -i http://127.0.0.1/ | head -n 12'
+curl -sS -I http://20.244.45.142 | head -n 10
+npm run dev
+cargo install leetrs --force
+lc
+lc status
+cls
+lc
+cls
+git status
+git add .
+git commit -m "Phase 2 Multi user session management"
+git rev-parse --short HEAD; docker build -t abdacodes:latest .
+docker save abdacodes:latest | ssh azure-server 'set -e; sudo docker load; sudo docker rm -f abdacodes 2>/dev/null || true; sudo docker run -d --name abdacodes --restart unless-stopped -p 3000:3000 abdacodes:latest; sudo docker ps --filter name=abdacodes --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"; curl -sS -i http://127.0.0.1:3000/api/health | head -n 8; curl -sS -i http://127.0.0.1/api/health | head -n 8'
+ssh azure-server '<\n>set -e<\n>sudo docker ps --filter name=abdacodes --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"<\n>sudo docker logs --tail 80 abdacodes || true<\n>for i in 1 2 3 4 5 6 7 8 9 10; do<\n>  code=$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3000/api/health || true)<\n>  if [ "$code" = "200" ]; then<\n>    echo "backend_ok"<\n>    break<\n>  fi<\n>  echo "backend_wait_$i:$code"<\n>  sleep 2<\n> done<\n>curl -sS -i http://127.0.0.1:3000/api/health | head -n 10<\n>curl -sS -i http://127.0.0.1/api/health | head -n 10<\n>'
+curl -sS -I http://20.244.45.142 | head -n 10
+cd we
+cls
+cd we
+ls
+npm run dev
+cd we
+cls
+npm run dev
+cargo install leetrs --force
+cls
+lc status
+cl
+l
+cls
+lc
+cls
+lc
+cd we
+ls
+git log
+cd gh
+cd hub
+cd
+ls
+cargo install ghcli
+ghcli
+cls
+ghcli
+cls
+ghcli
+cls
+nualias
+alias
+alias -h
+cls
+nualias
+cls
+nualias
+gc
+cargo install ghcli
+gc status
+cd con
+cd ghcli/
+ls
+cat credentials.json
+rm -f credentials.json
+cls
+gc
+cargo install leetrs --force
+lc
+config nu
+cnnu
+cnu
+config nu
+nualias
+cls
+nualias
+cla
+cls
+config nu
+cls
+lc
+cd leet
+pwd
+cd
+mv Leetcode/ LeetCode
+cl
+lc
+cnu
+cls
+clear
+lc
+cls
+lc
+nu
+nu
+nu
+nu
+nu
+nu
+nu
+nu
+nu
+lc
+cd .ssh/
+ls
+cat config
+ssh azure
+ssh azure-server 
+cls
+naulias
+nualias
+cl
+azu
+cls
+azu
+cnu
+cl
+gc
+cd abd
+cd codes
+code .
+git pull
+git stash
+git stash drop
+git pull
+cls
+curl -I https://rishal.me
+curl -I --max-time 5 http://rishal.me 2>&1
+curl -I --max-time 5 http://rishal.me out+err> /tmp/curl_test.txt; cat /tmp/curl_test.txt
+curl -I --max-time 5 https://rishal.me out+err> /tmp/curl_https.txt; cat /tmp/curl_https.txt
+curl -k -I --max-time 5 https://rishal.me out+err> /tmp/curl_ssl.txt; cat /tmp/curl_ssl.txt
+ssh azure-server "sudo apt update && sudo apt install -y certbot python3-certbot-nginx"
+ssh azure-server "sudo certbot --nginx -d rishal.me --non-interactive --agree-tos --email rishal@rishal.me"
+curl -I --max-time 5 https://rishal.me out+err> /tmp/verify_https.txt; cat /tmp/verify_https.txt
+ssh azure-server "sudo certbot --nginx -d rishal.studio --non-interactive --agree-tos --email rishal@rishal.me"
+curl -I --max-time 5 https://rishal.studio out+err> /tmp/verify_studio.txt; cat /tmp/verify_studio.txt
+t
+cd .conf
+ls
+git status
+gc
+cargo install ghcli
+cl
+gc
+which nualias
+cls
+git status
+rm -rf .git
+lz
+cl
+git init
