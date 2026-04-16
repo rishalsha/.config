@@ -1,0 +1,9 @@
+*
+!.gitignore
+!hypr
+!nushell
+!nvim
+!ghostty
+!tmux
+!waybar
+

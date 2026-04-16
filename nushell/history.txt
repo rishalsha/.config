@@ -5499,3 +5499,213 @@ rm -rf .git
 lz
 cl
 git init
+cnu
+clear
+rbt
+ls
+gc
+rbt
+ls
+cd hypr
+cd .config/hypr/
+ls
+cls
+ssh rishal@192.168.1.82
+cls
+ssh rishal@192.168.1.82
+clear
+ip
+ip a
+cd Documents/
+ls
+ssh
+ssh rishal@192.168.1.82
+cls
+mkdir bin
+cd bin/
+nvim nualias
+cls
+cd
+ls
+nualias
+cnu
+cd nu
+ls
+cat env.nu
+nualias
+cd
+cd bin/
+ls
+nualias
+./nualias
+rm nualias
+ls
+cd
+scp rishal@$(who am i | awk '{print $NF}' | tr -d '()'):/home/rishal/bin/nualias /home/rishal/bin/
+cls
+c
+nu
+nu
+cd bin/
+ls
+rm text.txt
+ls
+cd bin/
+ls
+cd we
+gc
+cd crust/
+ls
+git status
+git branch
+git fetch -b
+git fetch 
+cls
+git checkout dev
+ls
+git switch main
+ls
+git switch dev
+ls
+git log
+code .
+cls
+cd hub
+cd GitHubCLI/
+ls
+cd
+cd cr
+ls
+cd frontend/
+ls
+cls
+code ,
+c.
+nualias
+cls
+c.
+pnpm install
+npm
+cls
+pnpm
+pnpm install
+cl
+pnpm dev
+pnpm db:sed
+pnpm db:seed
+pnpm dev
+pnpm db:seed
+python
+cls
+python
+cls
+mkdir Python
+cd Python/
+nvim .
+nvim main.y
+mv main.y main.py
+nvim ,
+nvim main.py
+cls
+python main.py
+nvim .
+python main.py
+nvim .
+python main.py
+nvim text.txt
+cat text.txt
+nvim text.txt
+python main.py
+cl
+python main.py
+nvim text.txt
+python main.py
+nvim text.txt
+cat text.txt
+python main.py
+cls
+python main.py
+cl
+python main.py
+nvim main.py
+cat text.txt
+cls
+cl
+python main.py
+cat text.txt
+nvim text.txt
+python main.py
+nvim text.txt
+python main.py
+nvim .
+cd hub
+cd
+cd crust
+cd cr
+cd fro
+code .
+rbt
+xdpyinfo  | grep 'dimensions:' && cat /home/$USER/.config/chrome-remote-desktop/Size
+cd fro
+code .
+grd
+sudo systemctl status gnome-remote-desktop
+systemctl --user enable gnome-remote-desktop<\n>systemctl --user start gnome-remote-desktop
+systemctl --user status gnome-remote-desktop
+sudo pacman -S wayvnc
+wayvnc 0.0.0.0 5900
+cls
+sudo pacman -S rustdesk
+pnpm dev
+cl
+which keyd
+which keyed
+keyd
+cls
+ddcutil
+cargo install leetrs
+cl
+leetrs
+leetrs auth
+cls
+pnpm dev
+pnpm db:seed
+leetrs auth
+lc
+mkdir LeetCode
+lc
+qcd cng
+cd cnf
+cd conf
+git status
+git add .
+git status
+ls
+cls
+git status
+c
+git status
+git add .
+git status
+cat .gitignore
+nvim .gitignore
+ls
+ls .*
+tns
+tmux new-session
+tmux new-session -f
+cl
+cls
+cd conf
+ls
+cd omarchy/
+ls
+cd branding/
+ls
+cat about.txt
+cat screensaver.txt
+cl
+..
+ls
+nvim .gitignore
+git status

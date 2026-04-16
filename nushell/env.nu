@@ -21,3 +21,8 @@ $env.TERMINAL = "ghostty"
 # Import system PATH (bash compatibility)
 $env.PATH = ($env.PATH | split row ":" | prepend $"($env.HOME)/bin")
 
+
+# pnpm
+$env.PNPM_HOME = "/home/rishal/.local/share/pnpm"
+$env.PATH = ($env.PATH | split row (char esep) | prepend $env.PNPM_HOME )
+# pnpm end
