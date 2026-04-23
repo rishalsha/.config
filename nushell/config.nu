@@ -97,3 +97,5 @@ alias cnu = config nu
 alias cl = clear
 alias azu = ssh azure-server
 alias c. = code .
+alias p = python
+alias gs = git status

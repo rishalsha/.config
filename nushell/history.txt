@@ -5709,3 +5709,170 @@ cl
 ls
 nvim .gitignore
 git status
+git add .
+git status
+git commit -m "Pc Configurations"
+git status
+git push
+git auth
+git -h
+cl
+cd py
+cl
+cd py
+py main.py
+cl
+p
+cl
+nualias
+p main.py
+python main.py
+cls
+python main.py
+nvim .
+python main.py
+cl
+python main.py
+cls
+python main.py
+cls
+python main.py
+cls
+python main.py
+cl
+python main.py
+cl
+python main.py
+clsa
+cls
+python main.py
+python main.py\
+python main.py
+cl
+python main.py
+pwd
+ls
+/usr/rishal/Python/code.tx,m
+cl
+cd Python/
+ls
+mux
+sudo pacman -S python-pandas
+python main.py
+cl
+python main.py
+cls
+python main.py
+cl
+python main.py
+nvim .
+nvim auto.csv
+python main.py
+cat scientists.csv
+cls
+nvim sales.csv
+python main.py
+cls
+python main.py
+cls
+cd
+cl
+pip install numpy
+cl
+tmux ls
+cl
+gc
+cd Birthday-Countdown/
+ls
+git config -h
+cls
+git config --global user.name "rishalsha"
+git config --global user.email "rishal.p786@gmail.com"
+git config --list
+cls
+git push
+npm run dev
+code .
+git add .
+git commit -m "Modified tile name"
+git push origin 
+cd
+gc
+cl
+sudo apt install ffmpeg libavcodec-extra
+yay -S bluez-utils --noconfirm
+cls
+yay -S bluez-utils --noconfirm
+bash<\n>sudo tee /etc/systemd/system/bluetooth-autoconnect.service > /dev/null << 'EOF'<\n>[Unit]<\n>Description=Bluetooth Auto Connect BT16<\n>After=bluetooth.service<\n>[Service]<\n>Type=oneshot<\n>ExecStart=/usr/bin/bluetoothctl connect 65:A9:3C:86:24:37<\n>RemainAfterExit=yes<\n>[Install]<\n>WantedBy=multi-user.target<\n>EOF
+c
+cls
+c.
+cd nvi,
+cd nvim
+cd conf
+cd nvim/
+c.
+rbt
+c
+rbt
+cl
+systemctl status NetworkManager
+nmcli connection show
+bash
+sudo cat  /etc/systemd/resolved.conf | wl-copy
+sudo nvim  /etc/systemd/resolved.conf 
+sudo systemctl restart systemd-resolved
+ls -l /etc/resolv.conf
+cl
+tmux ls
+cd nvim
+ls
+cd lua/
+ls
+cd shadow/
+ls
+cd lazy/
+ls
+nvim qompile.lua
+cls
+cd py
+nvim main.py
+cd hypr
+nvim .
+rgrep
+grep
+grep -h
+grep --help
+cl
+ls
+nvim .
+cd hypr
+ls
+nvim hypridle.conf
+cd hy
+nvim .
+..
+gs
+cls
+nualias
+gs
+cls
+which gs
+cd /usr/bin/
+ls
+ls gs
+rm gs
+echo kjkj | sudo rm gs
+echo hi
+ls gs
+gs
+cl
+cd
+cd conf
+ls
+cl
+gs
+gd
+gs
+cls
+gs
