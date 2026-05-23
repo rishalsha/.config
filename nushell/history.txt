@@ -5876,3 +5876,250 @@ gd
 gs
 cls
 gs
+lz
+lc
+gc
+cl
+cd h
+ls
+cd 
+ls
+rm Win11_23H2_EnglishInternational_x64v2.iso
+ls
+cls
+ls
+cl
+fastfetch
+cl
+cd /
+grep 'omarchy'
+cls
+cd
+cd hy
+grep 'omarchy'
+cls
+grep -h
+grep --help
+ls
+cd scripts/
+ls
+cd ..
+cls
+cd /etc/
+ls
+c log e
+cd
+cls
+cd /etc/systemd/
+ls
+nvim logind.conf
+c
+cls
+c
+cls
+pwd
+cd Desktop/
+pwd
+cl
+ls
+dc
+cd
+ls
+cd des
+cls
+pwd
+cd ..
+pwd
+.
+cls
+cd des
+cl
+mkdir Test
+ls
+rm Test/
+cl
+cd py
+cl
+qq<\n>sDkadk;lksds;alkdsajdaksjdklsjadkljskjadlkjalkdjlaskjdlaskjdlakjsdlkjasldkjasldjalsjdlajdlkjsdkjajsdljasjdlajsdlajsdlk
+cl
+cd py
+nvim .
+python main.py
+cls
+tmux ls
+cl
+hopr main.py 
+cargo install hopr
+cls
+cd py
+cls
+sudo pacman -S python-tkinter
+nvim main.py
+cd py
+nvim ma
+n main.py
+pacman -S python-turtle
+sudo pacman -S python-turtle
+nvim main.py
+cl
+cp main.py imports.py
+cat imports.py
+nvim .
+ls
+cd ..
+ls
+cd py
+cl
+ls
+nvim .
+cl
+ls
+cp main.py imports.py
+nvim mai
+nvim .
+nvim main.py
+cp main.py imports.py
+cat imports.py
+nvim main.py
+nvim .
+cd py
+nvim .
+sudo pacman -S sane hplip simple-scan
+sudo systemctl enable --now cups.service
+scanimage -L
+simple-scan
+cls
+gemini
+npm
+cd hyp
+ls
+nvim bindings.conf
+nvim hyprland.conf
+nvim bindings.conf
+cl
+gemini
+cl
+c
+cl
+rbt
+cd /boot/limine/
+ls
+..
+sudo nvim limine.conf
+c;
+cl
+sudo n limine.conf
+sudo nvim limine.conf
+cd /boot/EFI/Microsoft/Boot/
+ls
+ls bootmgfw.efi
+cat bootmgfw.efi
+limine-deploy
+cd
+cd /boot/
+nvim limine.conf
+sudo nvim limine.conf
+limine-deploy
+limine-install --no-efi-register
+sudo limine-install --no-efi-register
+c
+rbt
+cd net
+cd ne
+cd
+cl
+mkdir Network 
+nvim server.c
+cp server.c client.c
+nvim
+n
+nualias 
+cd ne
+cd netw
+cd 
+cd Network/
+n
+cl
+n
+nvim .
+ls
+cd 
+ls server.c
+mv server.c /Network
+mv server.c ~/Network/
+mv client.c ~/Network/
+cd ne
+cd network
+cd
+cd ne
+cd w
+cl
+n
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+n
+cl
+n
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+n
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cl
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+n
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cl
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+rrbt
+rbt
+fastfetch
+rbt
+shd
+rbrt
+bt
+rbt
+nvim /boot/limine.conf
+sudo nvim /boot/limine.conf
+rbt
+cd Network/
+ls
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+cls
+n
+cd ne
+cls
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cat server.c client.c | wl-copy
+n
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+./client
+gcc server.c -o server  ; gcc client.c -o client ; ./server
+cls
+n
+cls
+cd ne
+nvim 
+n
+git status
+cd
+cd .config/
+git stat
+git status
