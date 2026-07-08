@@ -44,7 +44,7 @@ vim.keymap.set("n", "<leader>ee", "oif err != nil {<CR>}<Esc>Oreturn err<Esc>")
 
 vim.keymap.set("n", "<leader>mr", "<cmd>CellularAutomaton make_it_rain<CR>")
 vim.keymap.set("n", "<leader>bd", "<cmd>bd<CR>")
-vim.keymap.set("n", "<leader>ls", "<cmd>!lcode submit %<CR>") -- submit to leetcode
+vim.keymap.set("n", "<leader>ls", "<cmd>!/home/rishal/.cargo/bin/leetrs submit %<CR>") -- submit to leetcode
 vim.keymap.set("n", "<leader>w", "<cmd>w<CR>", { desc = "Save File" })
 vim.keymap.set("n", "<leader>wq", "<cmd>wq<CR>", { desc = "Save and Quit" })
 vim.keymap.set("n", "<leader>q", "<cmd>q!<CR>", { desc = "Quit" })
