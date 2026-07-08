@@ -1,0 +1,61 @@
+vim.g.mapleader = " "
+vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
+
+vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
+vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
+
+vim.keymap.set("n", "J", "mzJ`z")
+vim.keymap.set("n", "<C-d>", "<C-d>zz")
+vim.keymap.set("n", "<C-u>", "<C-u>zz")
+vim.keymap.set("n", "n", "nzzzv")
+vim.keymap.set("n", "N", "Nzzzv")
+
+vim.keymap.set("n", "<leader>vwm", function()
+	require("vim-with-me").StartVimWithMe()
+end)
+vim.keymap.set("n", "<leader>svwm", function()
+	require("vim-with-me").StopVimWithMe()
+end)
+
+-- greatest remap ever
+vim.keymap.set("x", "<leader>p", [["_dP]])
+
+-- next greatest remap ever : asbjornHaland
+vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]])
+vim.keymap.set("n", "<leader>Y", [["+Y]])
+
+vim.keymap.set({ "n", "v" }, "<leader>d", [["_d]])
+
+-- This is going to get me cancelled
+vim.keymap.set("i", "<C-c>", "<Esc>")
+
+vim.keymap.set("n", "Q", "<nop>")
+vim.keymap.set("n", "<C-f>", "<cmd>silent !tmux neww tmux-sessionizer<CR>")
+
+vim.keymap.set("n", "<leader>K", "<cmd>cnext<CR>zz")
+vim.keymap.set("n", "<leader>J", "<cmd>cprev<CR>zz")
+vim.keymap.set("n", "<leader>k", "<cmd>lnext<CR>zz")
+vim.keymap.set("n", "<leader>j", "<cmd>lprev<CR>zz")
+
+vim.keymap.set("n", "<leader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]])
+vim.keymap.set("n", "<leader>Xx", "<cmd>!chmod +x %<CR>", { silent = true })
+
+vim.keymap.set("n", "<leader>ee", "oif err != nil {<CR>}<Esc>Oreturn err<Esc>")
+
+vim.keymap.set("n", "<leader>mr", "<cmd>CellularAutomaton make_it_rain<CR>")
+vim.keymap.set("n", "<leader>bd", "<cmd>bd<CR>")
+vim.keymap.set("n", "<leader>ls", "<cmd>write<CR><cmd>botright 15split | terminal /home/rishal/.cargo/bin/leetrs submit %<CR>", { desc = "LeetCode Submit" })
+vim.keymap.set("n", "<leader>lt", "<cmd>write<CR><cmd>botright 15split | terminal /home/rishal/.cargo/bin/leetrs test %<CR>", { desc = "LeetCode Test" })
+vim.keymap.set("n", "<leader>w", "<cmd>w<CR>", { desc = "Save File" })
+vim.keymap.set("n", "<leader>wq", "<cmd>wq<CR>", { desc = "Save and Quit" })
+vim.keymap.set("n", "<leader>q", "<cmd>q!<CR>", { desc = "Quit" })
+
+-- vim.keymap.set({ "n", "i" }, "<C-s>", "<cmd>w<CR><Esc>")
+
+-- wrap
+vim.keymap.set("n", "<leader>uw", function()
+	vim.wo.wrap = not vim.wo.wrap
+end)
+
+vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "LSP Code Action" })
+vim.keymap.set("i", "kj", "<Esc>")

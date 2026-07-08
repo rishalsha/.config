@@ -1,0 +1,1 @@
+/home/rishal/.config/omarchy/current/theme/neovim.lua

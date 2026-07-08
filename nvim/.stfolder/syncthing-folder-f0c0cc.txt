@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: qpsdu-k3rkj
+created: 2026-03-21T10:20:23+05:30
